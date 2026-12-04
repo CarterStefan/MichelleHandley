@@ -71,54 +71,17 @@
 
   <main id="main">
 
-    <!-- Hero: the words only -->
-    <section class="hero mh-on-dark" aria-labelledby="page-title">
-      <div class="container grid hero__grid">
-        <div class="hero__text">
-          <h1 class="type-display hero__title" id="page-title">Let’s talk</h1>
+    <!-- The whole page is this card: the headline top left, the details bottom
+         left, and the message form beside them on an ivory panel. On phones
+         the form comes straight after the headline. -->
+    <section class="hero hero--card hero--page hero--contact mh-on-stage" aria-labelledby="page-title">
+      <div class="container hero__card mh-on-dark">
+        <div class="hero__head">
+          <h1 class="type-display hero__title" id="page-title"><span class="hero__line"><span>Let’s talk</span></span></h1>
           <p class="hero__lead">Questions, ideas, or just a hello. Send a message and I’ll get back to you within <!-- PLACEHOLDER: usual response time, e.g. two working days -->[RESPONSE TIME].</p>
         </div>
-      </div>
-      <picture class="mh-stave hero__stave" data-reveal="draw" aria-hidden="true">
-        <source media="(min-width: 768px)" srcset="images/brand/stave-wide-gold.svg" width="1440" height="81">
-        <img src="images/brand/stave-narrow-gold.svg" width="600" height="81" alt="">
-      </picture>
-    </section>
-
-    <!-- Contact details: the page's one gold block, with an ivory panel -->
-    <section class="sec mh-on-gold" aria-label="Contact details">
-      <div class="container">
-        <div class="panel mh-on-light" data-reveal>
-          <dl class="details details--four">
-            <div class="detail">
-              <dt class="mh-label">Email</dt>
-              <dd><!-- PLACEHOLDER: email address. Make it a mailto: link when it's known. -->[EMAIL]</dd>
-            </div>
-            <div class="detail">
-              <dt class="mh-label">Phone</dt>
-              <dd><!-- PLACEHOLDER: phone number. Make it a tel: link when it's known. -->[PHONE]</dd>
-            </div>
-            <div class="detail">
-              <dt class="mh-label">Instagram</dt>
-              <dd><!-- PLACEHOLDER: Instagram handle. Make it a link to the profile when it's known. -->[@HANDLE]</dd>
-            </div>
-            <div class="detail">
-              <dt class="mh-label">Based in</dt>
-              <dd>Stafford, Staffordshire</dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <!-- Form: ivory, in an outlined panel -->
-    <section class="sec mh-on-light" aria-labelledby="form-title">
-      <div class="container">
-        <div class="sec__head" data-reveal>
-          <h2 class="sec__title" id="form-title">Send a message</h2>
-        </div>
-        <div class="panel panel--outline panel--narrow" data-reveal>
-          <form class="form" action="https://api.web3forms.com/submit" method="post">
+        <div class="hero__form mh-on-light" id="message">
+          <form class="form" aria-labelledby="page-title" action="https://api.web3forms.com/submit" method="post">
             <!-- PLACEHOLDER: Web3Forms access key (free at web3forms.com, set up with Michelle's email address) -->
             <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
             <input type="hidden" name="subject" value="New message from the website">
@@ -150,7 +113,7 @@
             <div class="field">
               <label class="field__label" for="c-message">Your message</label>
               <p class="field__hint" id="c-message-hint">About lessons? Say what you’d love to sing, any exam or audition coming up, and your child’s age if the lessons are for them.</p>
-              <textarea class="field__input" id="c-message" name="message" rows="7" aria-describedby="c-message-hint" required></textarea>
+              <textarea class="field__input" id="c-message" name="message" rows="5" aria-describedby="c-message-hint" required></textarea>
               <p class="field__error" id="c-message-error" data-missing="Please add a message." hidden><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="currentColor"/><path d="M9 4.5V10M9 13V13.2" stroke-width="2.2" stroke-linecap="round"/></svg><span class="field__error-text"></span></p>
             </div>
 
@@ -159,6 +122,30 @@
             <p class="form__small">I’ll only use your details to reply. <a href="privacy.html">Privacy notice</a></p>
           </form>
         </div>
+        <div class="hero__foot">
+          <dl class="hero__contact">
+            <div>
+              <dt>Email</dt>
+              <dd><!-- PLACEHOLDER: email address. Make it a mailto: link when it's known. -->[EMAIL]</dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd><!-- PLACEHOLDER: phone number. Make it a tel: link when it's known. -->[PHONE]</dd>
+            </div>
+            <div>
+              <dt>Instagram</dt>
+              <dd><!-- PLACEHOLDER: Instagram handle. Make it a link to the profile when it's known. -->[@HANDLE]</dd>
+            </div>
+            <div>
+              <dt>Based in</dt>
+              <dd>Stafford, Staffordshire</dd>
+            </div>
+          </dl>
+        </div>
+        <picture class="mh-stave hero__stave" data-reveal="draw" aria-hidden="true">
+          <source media="(min-width: 768px)" srcset="images/brand/stave-wide-gold.svg" width="1440" height="81">
+          <img src="images/brand/stave-narrow-gold.svg" width="600" height="81" alt="">
+        </picture>
       </div>
     </section>
 

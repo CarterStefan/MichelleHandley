@@ -29,9 +29,9 @@ A parent or a nervous beginner decides whether to enquire on a few facts. These 
 
 | Item | Where it appears |
 |---|---|
-| Phone number | Footer (every page), home and lessons enquiry intros, contact details, structured data |
-| Email address | Footer (every page), enquiry intros, form "didn't send" messages, contact details, thank-you, privacy |
-| Instagram and Facebook links, Instagram handle | Footer (every page), contact details, thank-you, structured data |
+| Phone number | Footer (every page), home and lessons enquiry intros, the contact page's hero, structured data |
+| Email address | Footer (every page), enquiry intros, form "didn't send" messages, the contact page's hero, thank-you, privacy |
+| Instagram and Facebook links, Instagram handle | Footer (every page), the contact page's hero, thank-you, structured data |
 | Live domain | `<head>` of every indexed page, form redirects, `sitemap.xml`, `robots.txt`, structured data |
 | Web3Forms access key | The enquiry forms on home, lessons and contact |
 | Prices, lesson lengths, days and times | Home "How lessons work", lessons prices and "In person or online" |
@@ -74,77 +74,77 @@ A parent or a nervous beginner decides whether to enquire on a few facts. These 
 | Line | Visible token | What's needed |
 |---|---|---|
 | 8 | | Domain |
-| 112 | `[AGE]` | Youngest age taught, on the "Children and teens" card |
-| 124 | `[EXAM BOARDS]` | Exam boards |
-| 136 | `[LESSON LENGTH]`, `[DAYS AND TIMES]` | Lesson length or lengths; days and times lessons are available |
-| 142 | `[STUDIO DESCRIPTION]`, `[AREA OF STAFFORD]`, `[WHERE TO PARK, …]` | Where in-person lessons happen and which part of Stafford (not the full address); parking, step-free access and where parents can wait, or delete that last token |
-| 146 | `[WHAT YOU SEND AFTER EACH LESSON, …]` | Anything sent after online lessons, or delete |
-| 151–153 | Placeholder image and the label "Shot 8" | Photo of the online set-up (4:5 arch, shot 8) |
-| 165 | `[ONE LINE ABOUT YOUR PRICES, …]` | A line about pricing |
-| 172 | `[PRICE]` for `[LESSON LENGTH]` | First lesson |
-| 177 | `[PRICE]` for `[LESSON LENGTH]` | Single lessons |
-| 180–183 | `[BLOCK BOOKING, IF YOU OFFER ONE]`, `[HOW MANY LESSONS, AND ANY DISCOUNT]`, `[PRICE]` | A block booking, or delete the row |
-| 187 | `[NUMBER]`, `[WHAT HAPPENS WITH LATER CANCELLATIONS]` | Cancellation notice and terms |
-| 197–200 | The bracketed quote, `[NAME]`, `[WHO THEY ARE, …]` | A real testimonial (a different one from the home page) |
-| 250 | `[AGE]` | Youngest age taught |
-| 268 | `[HOW AND WHEN TO PAY]` | How and when students pay |
-| 274 | `[EXAM BOARDS]` | Exam boards |
-| 280 | `[YOUR SAFEGUARDING CHECK, …]` | Safeguarding answer. Only say yes once it's confirmed |
-| 292 | `[WHETHER THERE ARE STUDENT CONCERTS OR SHOWCASES, …]` | Whether there are concerts or showcases, and whether taking part is up to the student |
-| 309 | `[RESPONSE TIME]` | Usual response time, in the enquiry intro |
-| 312–313 | `[PHONE]`, `[EMAIL]` | Enquiry intro |
-| 317, 321 | | Web3Forms access key; domain in the redirect |
-| 351 | `[EMAIL]` | In the "didn't send" message |
-| 386–387, 394, 396 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+| 117 | `[AGE]` | Youngest age taught, on the "Children and teens" card |
+| 129 | `[EXAM BOARDS]` | Exam boards |
+| 141 | `[LESSON LENGTH]`, `[DAYS AND TIMES]` | Lesson length or lengths; days and times lessons are available |
+| 147 | `[STUDIO DESCRIPTION]`, `[AREA OF STAFFORD]`, `[WHERE TO PARK, …]` | Where in-person lessons happen and which part of Stafford (not the full address); parking, step-free access and where parents can wait, or delete that last token |
+| 151 | `[WHAT YOU SEND AFTER EACH LESSON, …]` | Anything sent after online lessons, or delete |
+| 156–158 | Placeholder image and the label "Shot 8" | Photo of the online set-up (4:5 arch, shot 8) |
+| 170 | `[ONE LINE ABOUT YOUR PRICES, …]` | A line about pricing |
+| 177 | `[PRICE]` for `[LESSON LENGTH]` | First lesson |
+| 182 | `[PRICE]` for `[LESSON LENGTH]` | Single lessons |
+| 185–188 | `[BLOCK BOOKING, IF YOU OFFER ONE]`, `[HOW MANY LESSONS, AND ANY DISCOUNT]`, `[PRICE]` | A block booking, or delete the row |
+| 192 | `[NUMBER]`, `[WHAT HAPPENS WITH LATER CANCELLATIONS]` | Cancellation notice and terms |
+| 202–205 | The bracketed quote, `[NAME]`, `[WHO THEY ARE, …]` | A real testimonial (a different one from the home page) |
+| 255 | `[AGE]` | Youngest age taught |
+| 273 | `[HOW AND WHEN TO PAY]` | How and when students pay |
+| 279 | `[EXAM BOARDS]` | Exam boards |
+| 285 | `[YOUR SAFEGUARDING CHECK, …]` | Safeguarding answer. Only say yes once it's confirmed |
+| 297 | `[WHETHER THERE ARE STUDENT CONCERTS OR SHOWCASES, …]` | Whether there are concerts or showcases, and whether taking part is up to the student |
+| 314 | `[RESPONSE TIME]` | Usual response time, in the enquiry intro |
+| 317–318 | `[PHONE]`, `[EMAIL]` | Enquiry intro |
+| 322, 326 | | Web3Forms access key; domain in the redirect |
+| 356 | `[EMAIL]` | In the "didn't send" message |
+| 391–392, 399, 401 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
 
 ### about.html
 
 | Line | Visible token | What's needed |
 |---|---|---|
 | 8 | | Domain |
-| 106–107 | `[YOUR STORY, IN YOUR OWN WORDS: HOW YOU STARTED SINGING]` | Michelle's story |
-| 108 | `[TRAINING]`, `[NUMBER]`, `[VENUES, SHOWS OR BANDS]` | Training, years performing, where |
-| 109–110 | `[A PERFORMING MOMENT THAT STAYED WITH YOU]` | A moment from performing |
-| 111–112 | `[WHY YOU TEACH, IN YOUR OWN WORDS]` | Why she teaches, in her own words |
-| 116–118, 128–130, 140–142, 145–147 | Four placeholder capsules and their labels, in the row under "My story" | Photos: shots 4, 5, 10 and 3 (5:9 capsule) |
-| 160–187 | Four credentials, from `[QUALIFICATION AND WHERE YOU TRAINED]` to `[PUBLIC LIABILITY INSURANCE]` (Performing is filled in) | Real qualifications and experience; delete any that don't apply. A Weddings row can come back with the weddings page |
-| 201–206 | Three personal details and `[HOBBY]` | In Michelle's own words |
-| 210–212 | Placeholder image and the label "Shot 9" | Detail photo (3:2 arch, shot 9) |
-| 260–261, 268, 270 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+| 110–111 | `[YOUR STORY, IN YOUR OWN WORDS: HOW YOU STARTED SINGING]` | Michelle's story |
+| 112 | `[TRAINING]`, `[NUMBER]`, `[VENUES, SHOWS OR BANDS]` | Training, years performing, where |
+| 113–114 | `[A PERFORMING MOMENT THAT STAYED WITH YOU]` | A moment from performing |
+| 115–116 | `[WHY YOU TEACH, IN YOUR OWN WORDS]` | Why she teaches, in her own words |
+| 120–122, 132–134, 144–146, 149–151 | Four placeholder capsules and their labels, in the row under "My story" | Photos: shots 4, 5, 10 and 3 (5:9 capsule) |
+| 164–191 | Four credentials, from `[QUALIFICATION AND WHERE YOU TRAINED]` to `[PUBLIC LIABILITY INSURANCE]` (Performing is filled in) | Real qualifications and experience; delete any that don't apply. A Weddings row can come back with the weddings page |
+| 205–210 | Three personal details and `[HOBBY]` | In Michelle's own words |
+| 214–216 | Placeholder image and the label "Shot 9" | Detail photo (3:2 arch, shot 9) |
+| 264–265, 272, 274 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
 
 ### contact.html
 
 | Line | Visible token | What's needed |
 |---|---|---|
 | 8 | | Domain |
-| 79 | `[RESPONSE TIME]` | Usual response time |
-| 95, 99, 103 | `[EMAIL]`, `[PHONE]`, `[@HANDLE]` | Contact details on the gold block; make them links |
-| 122, 126 | | Web3Forms access key; domain in the redirect |
-| 157 | `[EMAIL]` | In the "didn't send" message |
-| 192–193, 200, 202 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+| 81 | `[RESPONSE TIME]` | Usual response time |
+| 85, 89 | | Web3Forms access key; domain in the redirect |
+| 120 | `[EMAIL]` | In the "didn't send" message |
+| 129, 133, 137 | `[EMAIL]`, `[PHONE]`, `[@HANDLE]` | Contact details in the hero card, beside the form; make them links |
+| 179–180, 187, 189 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
 
 ### privacy.html
 
 | Line | Visible token | What's needed |
 |---|---|---|
 | 8 | | Domain |
-| 80 | `[DATE]` | Date the notice was last updated |
-| 89–94 | `[PRIVACY NOTICE TO COME: …]` | Check the whole template against ICO guidance, then delete this line |
-| 99 | `[EMAIL]` | Contact for privacy questions |
-| 128 | `[EMAIL PROVIDER]` | Email provider |
-| 129 | `[HOSTING PROVIDER]` | Hosting provider (probably GitHub Pages) |
-| 137 | `[UPDATE THIS IF ANALYTICS ARE ADDED]` | Only if analytics are added |
-| 144 | `[PERIOD]` twice | How long enquiries and booking records are kept |
-| 192–193, 200, 202 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+| 84 | `[DATE]` | Date the notice was last updated, in the hero card |
+| 94–99 | `[PRIVACY NOTICE TO COME: …]` | Check the whole template against ICO guidance, then delete this line |
+| 104 | `[EMAIL]` | Contact for privacy questions |
+| 133 | `[EMAIL PROVIDER]` | Email provider |
+| 134 | `[HOSTING PROVIDER]` | Hosting provider (probably GitHub Pages) |
+| 142 | `[UPDATE THIS IF ANALYTICS ARE ADDED]` | Only if analytics are added |
+| 149 | `[PERIOD]` twice | How long enquiries and booking records are kept |
+| 197–198, 205, 207 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
 
 ### thank-you.html and 404.html
 
 | File | Line | Visible token | What's needed |
 |---|---|---|---|
-| thank-you.html | 77 | `[RESPONSE TIME]` | Usual response time |
-| thank-you.html | 78 | `[EMAIL]`, Instagram link | Email address and Instagram URL |
-| thank-you.html | 125–126, 133, 135 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
-| 404.html | 121–122, 129, 131 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+| thank-you.html | 79 | `[RESPONSE TIME]` | Usual response time |
+| thank-you.html | 80 | `[EMAIL]`, Instagram link | Email address and Instagram URL |
+| thank-you.html | 131–132, 139, 141 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+| 404.html | 126–127, 134, 136 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
 
 ### Other files
 

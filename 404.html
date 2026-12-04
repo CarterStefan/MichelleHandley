@@ -69,26 +69,31 @@
 
   <main id="main">
 
-    <!-- The whole page is a title page. The frame is empty on purpose: its photo has wandered off -->
-    <section class="hero mh-on-dark" aria-labelledby="page-title">
-      <div class="container grid hero__grid">
+    <!-- Hero: an inset velvet card on the stage page, like home's. The headline
+         sits top left, the actions lower right, and the capsule at the right is empty on purpose: its photo has wandered off. The whole page is this card. -->
+    <section class="hero hero--card hero--page mh-on-stage" aria-labelledby="page-title">
+      <div class="container hero__card mh-on-dark">
         <div class="hero__text">
-          <p class="mh-label hero__label">Page not found</p>
-          <h1 class="type-display hero__title" id="page-title">That page has wandered off</h1>
-          <p class="hero__lead">Sorry, the page you were looking for isn’t here. It may have moved, or the link may have a typo. Here are the places most people are heading:</p>
-          <div class="btn-row">
-            <a class="mh-btn mh-btn--gold" href="lessons.html">Singing lessons</a>
-            <a class="mh-btn mh-btn--outline-on-dark" href="about.html">About me</a>
-            <a class="mh-btn mh-btn--outline-on-dark" href="contact.html">Contact</a>
+          <div class="hero__head">
+            <p class="mh-label hero__label">Page not found</p>
+            <h1 class="type-display hero__title" id="page-title"><span class="hero__line"><span>That page has</span></span> <span class="hero__line"><span>wandered off</span></span></h1>
+            <p class="hero__lead">Sorry, the page you were looking for isn’t here. It may have moved, or the link may have a typo. Here are the places most people are heading:</p>
           </div>
-          <p><a href="./">Or start again from the home page</a></p>
+          <div class="hero__foot">
+            <div class="btn-row">
+              <a class="mh-btn mh-btn--gold" href="lessons.html">Singing lessons</a>
+              <a class="mh-btn mh-btn--outline-on-dark" href="about.html">About me</a>
+              <a class="mh-btn mh-btn--outline-on-dark" href="contact.html">Contact</a>
+            </div>
+            <p><a href="./">Or start again from the home page</a></p>
+          </div>
         </div>
         <div class="hero__portrait mh-capsule" aria-hidden="true"></div>
+        <picture class="mh-stave hero__stave" data-reveal="draw" aria-hidden="true">
+          <source media="(min-width: 768px)" srcset="images/brand/stave-wide-gold.svg" width="1440" height="81">
+          <img src="images/brand/stave-narrow-gold.svg" width="600" height="81" alt="">
+        </picture>
       </div>
-      <picture class="mh-stave hero__stave" data-reveal="draw" aria-hidden="true">
-        <source media="(min-width: 768px)" srcset="images/brand/stave-wide-gold.svg" width="1440" height="81">
-        <img src="images/brand/stave-narrow-gold.svg" width="600" height="81" alt="">
-      </picture>
     </section>
 
   </main>

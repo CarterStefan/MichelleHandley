@@ -71,19 +71,24 @@
 
   <main id="main">
 
-    <!-- Hero: the words only -->
-    <section class="hero mh-on-dark" aria-labelledby="page-title">
-      <div class="container grid hero__grid">
+    <!-- Hero: an inset velvet card on the stage page, like home's. The headline
+         sits top left, the date it was last updated lower right. -->
+    <section class="hero hero--card hero--page mh-on-stage" aria-labelledby="page-title">
+      <div class="container hero__card mh-on-dark">
         <div class="hero__text">
-          <h1 class="type-display hero__title" id="page-title">Privacy notice</h1>
-          <p class="hero__lead">A plain-English explanation of what happens to the information you share through this website.</p>
-          <p>Last updated <!-- PLACEHOLDER: date the notice was last updated -->[DATE]</p>
+          <div class="hero__head">
+            <h1 class="type-display hero__title" id="page-title"><span class="hero__line"><span>Privacy notice</span></span></h1>
+            <p class="hero__lead">A plain-English explanation of what happens to the information you share through this website.</p>
+          </div>
+          <div class="hero__foot">
+            <p class="hero__place">Last updated <!-- PLACEHOLDER: date the notice was last updated -->[DATE]</p>
+          </div>
         </div>
+        <picture class="mh-stave hero__stave" data-reveal="draw" aria-hidden="true">
+          <source media="(min-width: 768px)" srcset="images/brand/stave-wide-gold.svg" width="1440" height="81">
+          <img src="images/brand/stave-narrow-gold.svg" width="600" height="81" alt="">
+        </picture>
       </div>
-      <picture class="mh-stave hero__stave" data-reveal="draw" aria-hidden="true">
-        <source media="(min-width: 768px)" srcset="images/brand/stave-wide-gold.svg" width="1440" height="81">
-        <img src="images/brand/stave-narrow-gold.svg" width="600" height="81" alt="">
-      </picture>
     </section>
 
     <!-- PLACEHOLDER: privacy notice. This is a starting template, not legal advice.

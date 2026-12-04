@@ -153,17 +153,10 @@
   .site-header::after { transition: opacity var(--mh-time-2) var(--mh-ease); }
 }
 
-/* ---- Hero: the title page. Velvet, with the stave along the bottom --------
-   The words on the left (an optional label, the headline, the lead, then the
-   actions side by side), and a portrait, if there is one, beside them. */
-.hero { padding-top: var(--mh-space-7); }
-.hero__grid {
-  position: relative;
-  z-index: 1;                       /* the portrait sits in front of the stave */
-  row-gap: var(--mh-space-7);
-  align-items: center;
-  padding-bottom: var(--mh-space-7);
-}
+/* ---- Hero: the title page ---------------------------------------------------
+   Every page opens on an inset velvet card on the stage page, ending on the
+   stave: home's (.hero--card) and the other pages' smaller sibling
+   (.hero--page), both below. These are the parts they share. */
 .hero__text {
   display: flex;
   flex-direction: column;
@@ -177,8 +170,6 @@
   line-height: var(--mh-leading-lead);
   color: var(--mh-color-text-muted);
 }
-.hero__text > p + p { margin-top: var(--mh-space-4); }
-.hero__text .btn-row { margin-top: var(--mh-space-6); }
 .hero__text .btn-row + p { margin-top: var(--mh-space-5); }
 .hero__text .btn-row .mh-btn { min-width: 0; }
 .hero__portrait {
@@ -195,30 +186,18 @@ main > .hero:only-child {
   flex-direction: column;
   min-height: calc(100svh - var(--mh-header));
 }
-main > .hero:only-child > .hero__grid {
-  flex: 1;
-  align-content: center;
-}
 
-/* The stave is cut flush at the section's sides and bottom, and the velvet
-   ends at its last line. Where an ivory or gold section follows, a shape in
-   that colour fills the stave below the middle of that line, and the gold
-   line paints over the join. The polygon traces the last line of
-   stave-narrow-gold.svg (stave-wide-gold.svg from 768px, below) in shares of
-   the stave's box, so it scales with the stave. It reaches 1px past the
-   bottom to hide any sub-pixel seam. The home page's card hero (below)
-   fills from its top line instead. */
+/* The stave is cut flush at the card's sides, and a shape in the stage
+   colour fills it below the middle of its top line (traced in .hero__card
+   .hero__stave::before below), so the gold line paints over the join. It
+   reaches 1px past the bottom to hide any sub-pixel seam. */
 .hero__stave { position: relative; z-index: 0; }
-.hero:not(.hero--card):has(+ .mh-on-light) .hero__stave { --mh-stave-fill: var(--mh-ivory); }
-.hero:not(.hero--card):has(+ .mh-on-gold) .hero__stave { --mh-stave-fill: var(--mh-gold); }
-.hero:not(.hero--card):has(+ .mh-on-light, + .mh-on-gold) .hero__stave::before,
 .hero__card .hero__stave::before {
   content: "";
   position: absolute;
   inset: 0 0 -1px;
   z-index: -1;
   background: var(--mh-stave-fill);
-  clip-path: polygon(0% 92.26%, 1.37% 92.94%, 2.72% 93.56%, 6.14% 94.85%, 9.49% 95.73%, 12.88% 96.21%, 16.25% 96.27%, 19.62% 95.90%, 23.02% 95.11%, 26.35% 93.94%, 29.79% 92.37%, 33.08% 90.54%, 36.55% 88.31%, 50.05% 77.75%, 63.55% 67.21%, 67.01% 64.99%, 70.28% 63.16%, 73.70% 61.60%, 77.02% 60.43%, 80.40% 59.65%, 83.75% 59.28%, 87.11% 59.34%, 90.49% 59.81%, 93.82% 60.70%, 97.22% 61.99%, 98.60% 62.61%, 100% 63.31%, 100% 100%, 0% 100%);
 }
 
 /* ---- The home hero: an inset card ----------------------------------------------
@@ -293,6 +272,10 @@ main > .hero:only-child > .hero__grid {
    reduced motion; the keyframes end on the resting state. */
 .hero__line { display: block; }
 .hero__line > span { display: block; }
+/* Every page's card plays the same entrance from its cue: home waits a
+   beat for Michelle to rise, the other pages start almost at once (see
+   .hero--page below), and only home's photo moves. */
+.hero--card { --hero-cue: var(--mh-time-3); }
 @media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
   .hero__photo img { animation: mh-hero-step-up var(--mh-time-4) var(--mh-ease) var(--mh-time-2) both; }
   /* Each line is clipped only below, with room for descenders */
@@ -302,11 +285,14 @@ main > .hero:only-child > .hero__grid {
     clip-path: inset(-1em -1em 0 -1em);
   }
   .hero__line > span { animation: mh-hero-line var(--mh-time-3) var(--mh-ease) both; }
-  .hero__line:nth-child(1) > span { animation-delay: var(--mh-time-3); }
-  .hero__line:nth-child(2) > span { animation-delay: calc(var(--mh-time-3) + var(--mh-time-2)); }
-  .hero--card .hero__lead { animation: mh-rise var(--mh-time-3) var(--mh-ease) var(--mh-time-4) both; }
-  .hero__place { animation: mh-hero-slide var(--mh-time-3) var(--mh-ease) calc(var(--mh-time-4) + var(--mh-time-2)) both; }
-  .hero--card .hero__text > .mh-btn { animation: mh-rise var(--mh-time-3) var(--mh-ease) calc(var(--mh-time-4) + var(--mh-time-3)) both; }
+  .hero__line:nth-child(1) > span { animation-delay: var(--hero-cue); }
+  .hero__line:nth-child(2) > span { animation-delay: calc(var(--hero-cue) + var(--mh-time-2)); }
+  .hero--card .hero__label { animation: mh-rise var(--mh-time-3) var(--mh-ease) var(--hero-cue) both; }
+  .hero--card .hero__lead,
+  .hero__head > p:not(.hero__label, .hero__lead) { animation: mh-rise var(--mh-time-3) var(--mh-ease) calc(var(--hero-cue) + var(--mh-time-3)) both; }
+  .hero__place { animation: mh-hero-slide var(--mh-time-3) var(--mh-ease) calc(var(--hero-cue) + var(--mh-time-3) + var(--mh-time-2)) both; }
+  .hero--card .hero__text > .mh-btn,
+  .hero__foot > :not(.hero__place) { animation: mh-rise var(--mh-time-3) var(--mh-ease) calc(var(--hero-cue) + 2 * var(--mh-time-3)) both; }
 }
 @keyframes mh-hero-step-up { from { transform: translateY(12%); } }
 @keyframes mh-hero-line { from { transform: translateY(110%); } }
@@ -316,6 +302,81 @@ main > .hero:only-child > .hero__grid {
     transform: translateX(var(--mh-space-6));
   }
 }
+
+/* ---- The other pages' hero: the home card's smaller sibling -----------------
+   The same inset velvet card on stage, ending on the stave's top line, with
+   the same diagonal: the headline (and lead) top left in .hero__head, a
+   display line and the actions lower right in .hero__foot. Her portrait is a
+   capsule, toned to the palette like the home photo, standing on the top
+   line at the card's right; from 58em the foot ends just left of it. It's
+   shorter than home's, so the page's content starts within the first
+   screen. Privacy has no portrait, so its card is a short one of words;
+   contact holds its form (below). On phones everything stacks: the words,
+   then the capsule on the line. */
+.hero--page { --hero-cue: var(--mh-time-1); }
+.hero--page .hero__title { max-width: none; }
+.hero__head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.hero__head > p + p { margin-top: var(--mh-space-4); }
+.hero--page .hero__lead { margin-bottom: 0; }
+.hero__foot {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: var(--mh-space-6);
+}
+.hero__foot .btn-row { margin-top: 0; }
+.hero--page .hero__text:not(:has(~ .hero__portrait)) { padding-bottom: var(--mh-space-7); }
+.hero--page .hero__portrait {
+  align-self: center;
+  width: min(48%, 12rem);
+  margin-top: var(--mh-space-7);
+}
+/* Its foot rests on the middle of the top line, at 22% of the stave's
+   height where the line crosses the middle of the card */
+.hero--page .hero__card:has(.hero__portrait) .hero__stave { margin-top: calc(-0.222 * 81 / 600 * 100%); }
+
+/* Contact is the simplest page: everything is in the card. The headline,
+   then the form on an ivory panel (forms sit only on ivory), then the
+   details; from 58em the words and details on the left, the form beside
+   them. */
+.hero--contact .hero__head {
+  position: relative;
+  z-index: 1;
+  padding: var(--mh-space-5) var(--mh-space-4) 0;
+}
+.hero__form {
+  position: relative;
+  z-index: 1;
+  margin: var(--mh-space-6) var(--mh-space-4) 0;
+  padding: var(--mh-space-5);
+}
+.hero--contact .hero__foot {
+  position: relative;
+  z-index: 1;
+  margin-top: 0;
+  padding: var(--mh-space-6) var(--mh-space-4) var(--mh-space-7);
+}
+/* The details: a label, then the detail, wrapping on a narrow phone */
+.hero__contact {
+  display: grid;
+  gap: var(--mh-space-2);
+  margin: 0;
+  font-size: var(--mh-text-lg);
+}
+.hero__contact > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--mh-space-3);
+}
+.hero__contact dt { color: var(--mh-color-text-muted); }
+.hero__contact dd { margin: 0; overflow-wrap: anywhere; }
+
+/* A page that is only a hero (thank-you, 404): the card fills the screen */
+main > .hero--page:only-child > .hero__card { flex: 1; }
 
 /* ---- Photo frames ----------------------------------------------------------
    brand.css draws them: .mh-capsule (5:9) for portraits, .mh-arch for wider
@@ -971,17 +1032,12 @@ main:has(> .hero:last-child) + .site-footer { border-top-color: transparent; }
   .site-nav a:focus-visible::after,
   .site-nav a[aria-current="page"]::after { transform: scaleX(1); }
 
-  /* Hero: the words on the left, the portrait on the right */
-  .hero { padding-top: var(--mh-space-8); }
-  .hero__grid > .hero__text { grid-column: 1 / span 9; }
-  .hero__grid:has(.hero__portrait) > .hero__text { grid-column: 1 / span 6; }
-  .hero__grid > .hero__portrait {
-    grid-column: 8 / -1;
-    justify-self: end;
-    width: min(100%, 17rem);
-  }
+  /* Hero */
   .hero--card .hero__text { padding: var(--mh-pad) var(--mh-pad) 0; }
   .hero__place { font-size: var(--mh-text-3xl); }
+  .hero--contact .hero__head { padding: var(--mh-pad) var(--mh-pad) 0; }
+  .hero__form { margin-inline: var(--mh-pad); }
+  .hero--contact .hero__foot { padding-inline: var(--mh-pad); }
 
   /* The headline holds still while the cards pass beside it */
   .split > .split__head {
@@ -1053,10 +1109,8 @@ main:has(> .hero:last-child) + .site-footer { border-top-color: transparent; }
    exactly when their <picture> sources (min-width: 768px) do. */
 @media (min-width: 768px) {
   .site-footer__logo { margin-block: 6.6%; }
-  .hero:not(.hero--card):has(+ .mh-on-light, + .mh-on-gold) .hero__stave::before {
-    clip-path: polygon(0% 92.14%, 4.79% 94.38%, 11.25% 96.04%, 15.00% 96.30%, 17.71% 96.16%, 24.17% 94.75%, 30.63% 91.93%, 37.09% 87.91%, 43.55% 83.06%, 50.01% 77.78%, 56.47% 72.48%, 62.93% 67.63%, 69.38% 63.63%, 75.84% 60.80%, 82.29% 59.40%, 85.00% 59.26%, 88.75% 59.52%, 95.21% 61.17%, 100% 63.42%, 100% 100%, 0% 100%);
-  }
   .hero__card .hero__stave { margin-top: calc(-0.41 * 81 / 1440 * 100%); }
+  .hero--page .hero__card:has(.hero__portrait) .hero__stave { margin-top: calc(-0.2222 * 81 / 1440 * 100%); }
   .hero__card .hero__stave::before {
     clip-path: polygon(0% 36.58%, 4.79% 38.82%, 11.25% 40.48%, 15.00% 40.74%, 17.71% 40.60%, 24.17% 39.19%, 30.63% 36.37%, 37.09% 32.35%, 43.55% 27.50%, 50.01% 22.22%, 56.47% 16.92%, 62.93% 12.07%, 69.38% 8.07%, 75.84% 5.24%, 82.29% 3.84%, 85.00% 3.70%, 88.75% 3.96%, 95.21% 5.61%, 100% 7.86%, 100% 100%, 0% 100%);
   }
@@ -1074,15 +1128,13 @@ main:has(> .hero:last-child) + .site-footer { border-top-color: transparent; }
 
 /* ==========================================================================
    From 58em: the header button has room (logo, nav and button need 888px to
-   share one line), the hero portrait grows, and four steps run across
+   share one line), the hero cards take their final shape, and four steps
+   run across
    ========================================================================== */
 @media (min-width: 58em) {
   .site-header__cta { display: inline-flex; }
 
-  .hero__grid:has(.hero__portrait) > .hero__text { grid-column: 1 / span 7; }
-  .hero__grid > .hero__portrait { width: min(100%, 22.5rem); }
-
-  /* The card hero: the words at two corners, Michelle between them. The
+  /* Home's card: the words at two corners, Michelle between them. The
      card fills the first screen but grows no taller than 68% of its width.
      The headline and the place keep their rows; the spare height splits
      1 : 4 : 1.5 above, between and below them, as in the drawing. */
@@ -1130,6 +1182,77 @@ main:has(> .hero:last-child) + .site-footer { border-top-color: transparent; }
     position: absolute;
     inset: auto 0 0;
     margin: 0;
+  }
+
+  /* The other pages' card: shorter than home's, about a third as tall as
+     it is wide (or 60% of the screen if that's less), and a quarter with no
+     portrait. Content can make it taller. Thank-you and 404 fill the
+     screen. The capsule stands at the right with its foot on the top line,
+     which peaks at 3.7% of the stave's height there; the words keep clear
+     of it. The display line is a size down from home's. */
+  .hero--page .hero__card {
+    --card-h: min(60svh, 0.36 * (100vw - 2 * var(--mh-gutter)));
+    display: flex;
+    min-height: var(--card-h);
+  }
+  .hero--page .hero__card:not(:has(.hero__portrait)) { min-height: calc(0.24 * (100vw - 2 * var(--mh-gutter))); }
+  .hero--page .hero__lead { max-width: 30rem; }
+  .hero--page .hero__place { font-size: min(var(--mh-text-2xl), 3.6cqw); }
+  main > .hero--page:only-child > .hero__card { --card-h: calc(100svh - var(--mh-header) - var(--mh-gutter)); }
+  .hero--page .hero__card .hero__stave { margin: 0; }
+  .hero--page .hero__text {
+    --foot: calc(0.963 * 81 / 1440 * 100cqw);   /* the capsule's foot, above the card's bottom */
+    --capsule-h: calc(var(--card-h) - var(--mh-pad) - var(--foot));
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--mh-space-6);
+    padding: var(--mh-pad) var(--mh-pad) calc(81 / 1440 * 100% + var(--mh-space-6));
+  }
+  .hero--page .hero__text:has(~ .hero__portrait) { padding-right: calc(var(--mh-pad) + var(--capsule-h) * 5 / 9 + var(--mh-space-8)); }
+  .hero--page .hero__portrait {
+    position: absolute;
+    right: var(--mh-pad);
+    bottom: calc(0.963 * 81 / 1440 * 100cqw);
+    width: auto;
+    height: calc(var(--card-h) - var(--mh-pad) - 0.963 * 81 / 1440 * 100cqw);
+    margin: 0;
+  }
+  .hero--page .hero__text:not(:has(~ .hero__portrait)) { padding-bottom: calc(81 / 1440 * 100% + var(--mh-space-6)); }
+  .hero__foot {
+    margin-top: 0;
+    align-self: flex-end;
+    align-items: flex-end;
+    text-align: right;
+  }
+  .hero__foot .btn-row { justify-content: flex-end; }
+
+  /* Contact: the words top left, the details bottom left, the form beside
+     them. The card's padding is in viewport units because a percentage
+     here would be of the section, not the card. */
+  .hero--contact .hero__card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 30rem);   /* the form no wider than it needs */
+    grid-template-rows: auto 1fr;
+    gap: 0 var(--mh-space-8);
+    padding: var(--mh-pad) var(--mh-pad) calc(81 / 1440 * (100vw - 2 * var(--mh-gutter)) + var(--mh-space-6));
+  }
+  .hero--contact .hero__head { padding: 0; }
+  .hero--contact .hero__form {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: start;
+    margin: 0;
+    padding: var(--mh-space-6);
+  }
+  .hero--contact .hero__foot {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: end;
+    align-items: flex-start;
+    padding: 0;
+    text-align: left;
   }
 
   .split > .stack { grid-column: 7 / -1; }

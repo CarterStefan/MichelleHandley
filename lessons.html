@@ -71,31 +71,36 @@
 
   <main id="main">
 
-    <!-- Hero: the words on the left, the portrait beside them -->
-    <section class="hero mh-on-dark" aria-labelledby="page-title">
-      <div class="container grid hero__grid">
+    <!-- Hero: an inset velvet card on the stage page, like home's. The headline
+         sits top left, the place and the actions lower right, and her portrait stands on the stave's top line at the right. -->
+    <section class="hero hero--card hero--page mh-on-stage" aria-labelledby="page-title">
+      <div class="container hero__card mh-on-dark">
         <div class="hero__text">
-          <p class="mh-label hero__label">In Stafford and online</p>
-          <h1 class="type-display hero__title" id="page-title">Pop and musical theatre singing lessons</h1>
-          <p class="hero__lead">Whether it’s karaoke confidence, your next grade or finally joining that choir, we’ll work at your pace on songs you actually want to sing.</p>
-          <div class="btn-row">
-            <a class="mh-btn mh-btn--gold" href="#enquire">Book a first lesson</a>
-            <a class="mh-btn mh-btn--outline-on-dark" href="#prices">See prices</a>
+          <div class="hero__head">
+            <h1 class="type-display hero__title" id="page-title"><span class="hero__line"><span>Pop and musical theatre</span></span> <span class="hero__line"><span>singing lessons</span></span></h1>
+            <p class="hero__lead">Whether it’s karaoke confidence, your next grade or finally joining that choir, we’ll work at your pace on songs you actually want to sing.</p>
+          </div>
+          <div class="hero__foot">
+            <p class="hero__place">Stafford &amp; online</p>
+            <div class="btn-row">
+              <a class="mh-btn mh-btn--gold" href="#enquire">Book a first lesson</a>
+              <a class="mh-btn mh-btn--outline-on-dark" href="#prices">See prices</a>
+            </div>
           </div>
         </div>
         <div class="hero__portrait mh-capsule">
-          <!-- The capsule is 5:9, so this photo shows about 1.25 times the capsule's width -->
+          <!-- Toned to the palette like the home photo. The capsule is 5:9, so this photo shows about 1.25 times the capsule's width. -->
           <picture>
-            <source type="image/avif" srcset="images/stage-twirl-400.avif 400w, images/stage-twirl-595.avif 595w" sizes="(min-width: 58em) 22.5rem, (min-width: 48em) 17rem, 16.5rem">
-            <source type="image/webp" srcset="images/stage-twirl-400.webp 400w, images/stage-twirl-595.webp 595w" sizes="(min-width: 58em) 22.5rem, (min-width: 48em) 17rem, 16.5rem">
-            <img src="images/stage-twirl-595.jpg" srcset="images/stage-twirl-400.jpg 400w, images/stage-twirl-595.jpg 595w" sizes="(min-width: 58em) 22.5rem, (min-width: 48em) 17rem, 16.5rem" width="595" height="859" alt="Michelle as Eva Perón in Evita, in a white suit and hat, smiling mid-twirl" fetchpriority="high" decoding="async">
+            <source type="image/avif" srcset="images/stage-twirl-toned-400.avif 400w, images/stage-twirl-toned-595.avif 595w" sizes="(min-width: 58em) 24rem, 21rem">
+            <source type="image/webp" srcset="images/stage-twirl-toned-400.webp 400w, images/stage-twirl-toned-595.webp 595w" sizes="(min-width: 58em) 24rem, 21rem">
+            <img src="images/stage-twirl-toned-595.jpg" srcset="images/stage-twirl-toned-400.jpg 400w, images/stage-twirl-toned-595.jpg 595w" sizes="(min-width: 58em) 24rem, 21rem" width="595" height="859" alt="Michelle as Eva Perón in Evita, in a white suit and hat, smiling mid-twirl" fetchpriority="high" decoding="async">
           </picture>
         </div>
+        <picture class="mh-stave hero__stave" data-reveal="draw" aria-hidden="true">
+          <source media="(min-width: 768px)" srcset="images/brand/stave-wide-gold.svg" width="1440" height="81">
+          <img src="images/brand/stave-narrow-gold.svg" width="600" height="81" alt="">
+        </picture>
       </div>
-      <picture class="mh-stave hero__stave" data-reveal="draw" aria-hidden="true">
-        <source media="(min-width: 768px)" srcset="images/brand/stave-wide-gold.svg" width="1440" height="81">
-        <img src="images/brand/stave-narrow-gold.svg" width="600" height="81" alt="">
-      </picture>
     </section>
 
     <!-- Who lessons are for: the page's one gold block. The headline holds still while three cards stack beside it -->

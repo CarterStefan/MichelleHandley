@@ -71,29 +71,33 @@
 
   <main id="main">
 
-    <!-- Hero: the words on the left, the portrait beside them -->
-    <section class="hero mh-on-dark" aria-labelledby="page-title">
-      <div class="container grid hero__grid">
+    <!-- Hero: an inset velvet card on the stage page, like home's. The headline
+         sits top left, the display line and the button lower right, and her portrait stands on the stave's top line at the right. -->
+    <section class="hero hero--card hero--page mh-on-stage" aria-labelledby="page-title">
+      <div class="container hero__card mh-on-dark">
         <div class="hero__text">
-          <h1 class="type-display hero__title" id="page-title">Hello, I’m Michelle</h1>
-          <p class="hero__lead">I’m a singer and singing teacher in Stafford, teaching pop and musical theatre in person and online.</p>
-          <div class="btn-row">
+          <div class="hero__head">
+            <h1 class="type-display hero__title" id="page-title"><span class="hero__line"><span>Hello, I’m Michelle</span></span></h1>
+            <p class="hero__lead">I’m a singer and singing teacher in Stafford, teaching pop and musical theatre in person and online.</p>
+          </div>
+          <div class="hero__foot">
+            <p class="hero__place">Singer &amp; teacher</p>
             <a class="mh-btn mh-btn--gold" href="./#contact">Book a first lesson</a>
           </div>
         </div>
         <div class="hero__portrait mh-capsule">
-          <!-- The capsule is 5:9, so this 4:5 photo shows about 1.44 times the capsule's width -->
+          <!-- Toned to the palette like the home photo. The capsule is 5:9, so this 4:5 photo shows about 1.44 times the capsule's width. -->
           <picture>
-            <source type="image/avif" srcset="images/about-portrait-480.avif 480w, images/about-portrait-688.avif 688w" sizes="(min-width: 58em) 22.5rem, (min-width: 48em) 17rem, 16.5rem">
-            <source type="image/webp" srcset="images/about-portrait-480.webp 480w, images/about-portrait-688.webp 688w" sizes="(min-width: 58em) 22.5rem, (min-width: 48em) 17rem, 16.5rem">
-            <img src="images/about-portrait-688.jpg" srcset="images/about-portrait-480.jpg 480w, images/about-portrait-688.jpg 688w" sizes="(min-width: 58em) 22.5rem, (min-width: 48em) 17rem, 16.5rem" width="688" height="860" alt="Michelle Handley as Tzeitel in Fiddler on the Roof, holding a tin bucket in front of a wooden stable door" fetchpriority="high" decoding="async">
+            <source type="image/avif" srcset="images/about-portrait-toned-480.avif 480w, images/about-portrait-toned-688.avif 688w" sizes="(min-width: 58em) 28rem, 24rem">
+            <source type="image/webp" srcset="images/about-portrait-toned-480.webp 480w, images/about-portrait-toned-688.webp 688w" sizes="(min-width: 58em) 28rem, 24rem">
+            <img src="images/about-portrait-toned-688.jpg" srcset="images/about-portrait-toned-480.jpg 480w, images/about-portrait-toned-688.jpg 688w" sizes="(min-width: 58em) 28rem, 24rem" width="688" height="860" alt="Michelle Handley as Tzeitel in Fiddler on the Roof, holding a tin bucket in front of a wooden stable door" fetchpriority="high" decoding="async">
           </picture>
         </div>
+        <picture class="mh-stave hero__stave" data-reveal="draw" aria-hidden="true">
+          <source media="(min-width: 768px)" srcset="images/brand/stave-wide-gold.svg" width="1440" height="81">
+          <img src="images/brand/stave-narrow-gold.svg" width="600" height="81" alt="">
+        </picture>
       </div>
-      <picture class="mh-stave hero__stave" data-reveal="draw" aria-hidden="true">
-        <source media="(min-width: 768px)" srcset="images/brand/stave-wide-gold.svg" width="1440" height="81">
-        <img src="images/brand/stave-narrow-gold.svg" width="600" height="81" alt="">
-      </picture>
     </section>
 
     <!-- My story: one centred column of text, then a row of six capsules -->

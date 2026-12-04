@@ -69,30 +69,36 @@
 
   <main id="main">
 
-    <!-- The whole page is a title page: the words beside the portrait -->
-    <section class="hero mh-on-dark" aria-labelledby="page-title">
-      <div class="container grid hero__grid">
+    <!-- Hero: an inset velvet card on the stage page, like home's. The headline
+         sits top left, the actions lower right, and her portrait stands on the stave's top line at the right. The whole page is this card. -->
+    <section class="hero hero--card hero--page mh-on-stage" aria-labelledby="page-title">
+      <div class="container hero__card mh-on-dark">
         <div class="hero__text">
-          <h1 class="type-display hero__title" id="page-title">Thank you. I’ll be in touch soon.</h1>
-          <p class="hero__lead">I usually reply within <!-- PLACEHOLDER: usual response time, e.g. two working days -->[RESPONSE TIME].</p>
-          <p>If you don’t hear back, please check your spam folder, or email me directly at <!-- PLACEHOLDER: email address. Make it a mailto: link when it's known. -->[EMAIL]. In the meantime, you’ll find me on <!-- PLACEHOLDER: Instagram URL --><a href="https://www.instagram.com/" rel="me">Instagram</a>.</p>
-          <div class="btn-row">
-            <a class="mh-btn mh-btn--gold" href="lessons.html#first-lesson">Your first lesson</a>
-            <a class="mh-btn mh-btn--outline-on-dark" href="about.html">More about me</a>
+          <div class="hero__head">
+            <h1 class="type-display hero__title" id="page-title"><span class="hero__line"><span>Thank you.</span></span> <span class="hero__line"><span>I’ll be in touch soon.</span></span></h1>
+            <p class="hero__lead">I usually reply within <!-- PLACEHOLDER: usual response time, e.g. two working days -->[RESPONSE TIME].</p>
+            <p>If you don’t hear back, please check your spam folder, or email me directly at <!-- PLACEHOLDER: email address. Make it a mailto: link when it's known. -->[EMAIL]. In the meantime, you’ll find me on <!-- PLACEHOLDER: Instagram URL --><a href="https://www.instagram.com/" rel="me">Instagram</a>.</p>
+          </div>
+          <div class="hero__foot">
+            <div class="btn-row">
+              <a class="mh-btn mh-btn--gold" href="lessons.html#first-lesson">Your first lesson</a>
+              <a class="mh-btn mh-btn--outline-on-dark" href="about.html">More about me</a>
+            </div>
           </div>
         </div>
         <div class="hero__portrait mh-capsule">
+          <!-- Toned to the palette like the home photo. The capsule is 5:9, so this square photo shows about 1.8 times the capsule's width. -->
           <picture>
-            <source type="image/avif" srcset="images/stage-twirl-400.avif 400w, images/stage-twirl-595.avif 595w" sizes="(min-width: 58em) 22.5rem, (min-width: 48em) 17rem, 16.5rem">
-            <source type="image/webp" srcset="images/stage-twirl-400.webp 400w, images/stage-twirl-595.webp 595w" sizes="(min-width: 58em) 22.5rem, (min-width: 48em) 17rem, 16.5rem">
-            <img src="images/stage-twirl-595.jpg" srcset="images/stage-twirl-400.jpg 400w, images/stage-twirl-595.jpg 595w" sizes="(min-width: 58em) 22.5rem, (min-width: 48em) 17rem, 16.5rem" width="595" height="859" alt="Michelle as Eva Perón in Evita, in a white suit and hat, smiling mid-twirl" fetchpriority="high" decoding="async">
+            <source type="image/avif" srcset="images/stage-reach-toned-480.avif 480w, images/stage-reach-toned-884.avif 884w" sizes="(min-width: 58em) 34rem, 30rem">
+            <source type="image/webp" srcset="images/stage-reach-toned-480.webp 480w, images/stage-reach-toned-884.webp 884w" sizes="(min-width: 58em) 34rem, 30rem">
+            <img src="images/stage-reach-toned-884.jpg" srcset="images/stage-reach-toned-480.jpg 480w, images/stage-reach-toned-884.jpg 884w" sizes="(min-width: 58em) 34rem, 30rem" width="884" height="885" alt="Michelle as Sister Mary Robert in Sister Act, reaching out with one hand as she sings" fetchpriority="high" decoding="async">
           </picture>
         </div>
+        <picture class="mh-stave hero__stave" data-reveal="draw" aria-hidden="true">
+          <source media="(min-width: 768px)" srcset="images/brand/stave-wide-gold.svg" width="1440" height="81">
+          <img src="images/brand/stave-narrow-gold.svg" width="600" height="81" alt="">
+        </picture>
       </div>
-      <picture class="mh-stave hero__stave" data-reveal="draw" aria-hidden="true">
-        <source media="(min-width: 768px)" srcset="images/brand/stave-wide-gold.svg" width="1440" height="81">
-        <img src="images/brand/stave-narrow-gold.svg" width="600" height="81" alt="">
-      </picture>
     </section>
 
   </main>
