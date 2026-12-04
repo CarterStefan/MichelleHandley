@@ -7,7 +7,7 @@ Every unknown fact on the site is marked two ways:
 
 Hidden ones (the domain, the form key, photos, structured data, `robots.txt`, `sitemap.xml`) have the comment or a `PLACEHOLDER` string only.
 
-To find them all, search the project for `PLACEHOLDER` (comments) and for `[` followed by a capital letter (visible tokens). Before launch, both searches should find only this file. Line numbers are correct as of 3 December 2026; keep them up to date by hand when you edit a page.
+To find them all, search the project for `PLACEHOLDER` (comments) and for `[` followed by a capital letter (visible tokens). Before launch, both searches should find only this file. Line numbers are correct as of 4 December 2026; keep them up to date by hand when you edit a page.
 
 When you replace a placeholder, delete both the comment and the bracketed token. For a photo, also delete the label `<p class="photo-note">` that names the shot. The shot numbers match `PHOTOGRAPHY.md` and the brand summary's shot list.
 
@@ -17,7 +17,7 @@ A parent or a nervous beginner decides whether to enquire on a few facts. These 
 
 | Item | Where | If it isn't confirmed by launch |
 |---|---|---|
-| Lesson price and length | Home "Where, when and how much", lessons prices | Don't launch without it: it's the first thing people look for |
+| Lesson price and length | Home "Where, when and how much", the prices page (the hero and the list) | Don't launch without it: it's the first thing people look for |
 | Usual response time | Home and lessons enquiry intros, contact, thank-you | Delete the sentence that holds it |
 | Safeguarding check (e.g. enhanced DBS) | Lessons question "Are you checked to work with children?", about "Safeguarding" | Delete that question and that row. Once it's confirmed, also add one line beside "Booking for someone under 18?" in both enquiry intros |
 | Public liability insurance | About "Insurance" | Delete the row |
@@ -34,9 +34,9 @@ A parent or a nervous beginner decides whether to enquire on a few facts. These 
 | Instagram and Facebook links, Instagram handle | Footer (every page), the contact page's hero, thank-you, structured data |
 | Live domain | `<head>` of every indexed page, form redirects, `sitemap.xml`, `robots.txt`, structured data |
 | Web3Forms access key | The enquiry forms on home, lessons and contact |
-| Prices, lesson lengths, days and times | Home "How lessons work", lessons prices and "In person or online" |
-| Cancellation notice and terms, and whether there's a block booking | Lessons prices |
-| How and when students pay | Lessons questions |
+| Prices, lesson lengths, days and times | Home "How lessons work", the prices page, lessons "In person or online" |
+| Cancellation notice and terms, and whether there's a block booking | Prices page |
+| How and when students pay | Prices page "The practical bits" |
 | Where in-person lessons happen: the studio, which part of Stafford, and parking, step-free access and where parents can wait | Lessons "In person or online" |
 | Ages taught and exam boards | Lessons cards and questions |
 | Safeguarding check (e.g. enhanced DBS) and whether parents can sit in | Lessons questions, about credentials |
@@ -77,25 +77,33 @@ A parent or a nervous beginner decides whether to enquire on a few facts. These 
 | 117 | `[AGE]` | Youngest age taught, on the "Children and teens" card |
 | 129 | `[EXAM BOARDS]` | Exam boards |
 | 141 | `[LESSON LENGTH]`, `[DAYS AND TIMES]` | Lesson length or lengths; days and times lessons are available |
-| 147 | `[STUDIO DESCRIPTION]`, `[AREA OF STAFFORD]`, `[WHERE TO PARK, …]` | Where in-person lessons happen and which part of Stafford (not the full address); parking, step-free access and where parents can wait, or delete that last token |
-| 151 | `[WHAT YOU SEND AFTER EACH LESSON, …]` | Anything sent after online lessons, or delete |
-| 156–158 | Placeholder image and the label "Shot 8" | Photo of the online set-up (4:5 arch, shot 8) |
-| 170 | `[ONE LINE ABOUT YOUR PRICES, …]` | A line about pricing |
-| 177 | `[PRICE]` for `[LESSON LENGTH]` | First lesson |
-| 182 | `[PRICE]` for `[LESSON LENGTH]` | Single lessons |
-| 185–188 | `[BLOCK BOOKING, IF YOU OFFER ONE]`, `[HOW MANY LESSONS, AND ANY DISCOUNT]`, `[PRICE]` | A block booking, or delete the row |
-| 192 | `[NUMBER]`, `[WHAT HAPPENS WITH LATER CANCELLATIONS]` | Cancellation notice and terms |
-| 202–205 | The bracketed quote, `[NAME]`, `[WHO THEY ARE, …]` | A real testimonial (a different one from the home page) |
-| 255 | `[AGE]` | Youngest age taught |
-| 273 | `[HOW AND WHEN TO PAY]` | How and when students pay |
-| 279 | `[EXAM BOARDS]` | Exam boards |
-| 285 | `[YOUR SAFEGUARDING CHECK, …]` | Safeguarding answer. Only say yes once it's confirmed |
-| 297 | `[WHETHER THERE ARE STUDENT CONCERTS OR SHOWCASES, …]` | Whether there are concerts or showcases, and whether taking part is up to the student |
-| 314 | `[RESPONSE TIME]` | Usual response time, in the enquiry intro |
-| 317–318 | `[PHONE]`, `[EMAIL]` | Enquiry intro |
-| 322, 326 | | Web3Forms access key; domain in the redirect |
-| 356 | `[EMAIL]` | In the "didn't send" message |
-| 391–392, 399, 401 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+| 148 | `[STUDIO DESCRIPTION]`, `[AREA OF STAFFORD]`, `[WHERE TO PARK, …]` | Where in-person lessons happen and which part of Stafford (not the full address); parking, step-free access and where parents can wait, or delete that last token |
+| 152 | `[WHAT YOU SEND AFTER EACH LESSON, …]` | Anything sent after online lessons, or delete |
+| 157–159 | Placeholder image and the label "Shot 8" | Photo of the online set-up (4:5 arch, shot 8) |
+| 169–172 | The bracketed quote, `[NAME]`, `[WHO THEY ARE, …]` | A real testimonial (a different one from the home page) |
+| 222 | `[AGE]` | Youngest age taught |
+| 240 | `[EXAM BOARDS]` | Exam boards |
+| 246 | `[YOUR SAFEGUARDING CHECK, …]` | Safeguarding answer. Only say yes once it's confirmed |
+| 258 | `[WHETHER THERE ARE STUDENT CONCERTS OR SHOWCASES, …]` | Whether there are concerts or showcases, and whether taking part is up to the student |
+| 275 | `[RESPONSE TIME]` | Usual response time, in the enquiry intro |
+| 278–279 | `[PHONE]`, `[EMAIL]` | Enquiry intro |
+| 283, 287 | | Web3Forms access key; domain in the redirect |
+| 317 | `[EMAIL]` | In the "didn't send" message |
+| 352–353, 360, 362 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+
+### prices.html
+
+| Line | Visible token | What's needed |
+|---|---|---|
+| 8 | | Domain |
+| 86 | `[PRICE]` | First lesson price, in the hero card (the same as line 109) |
+| 102 | `[ONE LINE ABOUT YOUR PRICES, …]` | A line about pricing |
+| 109 | `[PRICE]` for `[LESSON LENGTH]` | First lesson |
+| 114 | `[PRICE]` for `[LESSON LENGTH]` | Single lessons |
+| 117–120 | `[BLOCK BOOKING, IF YOU OFFER ONE]`, `[HOW MANY LESSONS, AND ANY DISCOUNT]`, `[PRICE]` | A block booking, or delete the row |
+| 140 | `[HOW AND WHEN TO PAY]` | How and when students pay |
+| 144 | `[NUMBER]`, `[WHAT HAPPENS WITH LATER CANCELLATIONS]` | Cancellation notice and terms |
+| 186–187, 194, 196 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
 
 ### about.html
 

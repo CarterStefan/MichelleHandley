@@ -6,7 +6,8 @@ The website for Michelle Handley's singing lessons, in her October 2026 visual i
 
 ```
 index.html        Home: hero, who lessons are for, how lessons work, meet Michelle, testimonial, enquiry form
-lessons.html      Who lessons suit, in person or online, prices, first lesson, questions, enquiry form
+lessons.html      Who lessons suit, in person or online, first lesson, questions, enquiry form
+prices.html       Prices, then paying, rearranging and how often
 about.html        Michelle's story, training and experience, a few things about her
 contact.html      Contact details and a general message form
 privacy.html      Privacy notice (a template to check before launch)
