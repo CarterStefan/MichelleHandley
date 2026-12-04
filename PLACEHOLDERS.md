@@ -9,7 +9,9 @@ Hidden ones (the domain, the form key, photos, structured data, `robots.txt`, `s
 
 To find them all, search the project for `PLACEHOLDER` (comments) and for `[` followed by a capital letter (visible tokens). Before launch, both searches should find only this file. Line numbers are correct as of 4 December 2026; keep them up to date by hand when you edit a page.
 
-When you replace a placeholder, delete both the comment and the bracketed token. For a photo, also delete the label `<p class="photo-note">` that names the shot. The shot numbers match `PHOTOGRAPHY.md` and the brand summary's shot list.
+**Sample content (December 2026).** So the site can be previewed as it will look, every visible token now holds a made-up sample value instead of its `[CAPITALS]` token (prices, times, the studio, exam boards, qualifications, the story, both testimonials, the phone number `07700 900123`, which is in Ofcom's range kept for drama, and `hello@michellehandley.co.uk`). None of it is real. Each sample still has its `PLACEHOLDER` comment just before it, so searching for `PLACEHOLDER` finds them all; the `[` search no longer does. The tables below still name the token each sample replaced. Before launch, swap every sample for Michelle's real answer or delete it as described, and don't publish the samples: the testimonials in particular are invented.
+
+When you replace a placeholder, delete both the comment and the bracketed token (or the sample). For a photo, also delete the label `<p class="photo-note">` that names the shot. The shot numbers match `PHOTOGRAPHY.md` and the brand summary's shot list.
 
 ## Before launch: trust content
 
@@ -79,7 +81,7 @@ A parent or a nervous beginner decides whether to enquire on a few facts. These 
 | 141 | `[LESSON LENGTH]`, `[DAYS AND TIMES]` | Lesson length or lengths; days and times lessons are available |
 | 148 | `[STUDIO DESCRIPTION]`, `[AREA OF STAFFORD]`, `[WHERE TO PARK, …]` | Where in-person lessons happen and which part of Stafford (not the full address); parking, step-free access and where parents can wait, or delete that last token |
 | 152 | `[WHAT YOU SEND AFTER EACH LESSON, …]` | Anything sent after online lessons, or delete |
-| 157–159 | Placeholder image and the label "Shot 8" | Photo of the online set-up (4:5 arch, shot 8) |
+| 157–159 | Placeholder image and the label "Shot 8" | Photo of the online set-up (5:9 capsule, shot 8) |
 | 169–172 | The bracketed quote, `[NAME]`, `[WHO THEY ARE, …]` | A real testimonial (a different one from the home page) |
 | 228 | `[AGE]` | Youngest age taught |
 | 246 | `[EXAM BOARDS]` | Exam boards |
@@ -118,7 +120,7 @@ A parent or a nervous beginner decides whether to enquire on a few facts. These 
 | 120–122, 132–134, 144–146, 149–151 | Four placeholder capsules and their labels, in the row under "My story" | Photos: shots 4, 5, 10 and 3 (5:9 capsule) |
 | 164–191 | Four credentials, from `[QUALIFICATION AND WHERE YOU TRAINED]` to `[PUBLIC LIABILITY INSURANCE]` (Performing is filled in) | Real qualifications and experience; delete any that don't apply. A Weddings row can come back with the weddings page |
 | 205–210 | Three personal details and `[HOBBY]` | In Michelle's own words |
-| 214–216 | Placeholder image and the label "Shot 9" | Detail photo (3:2 arch, shot 9) |
+| 214–216 | Placeholder image and the label "Shot 9" | Detail photo (5:9 capsule, shot 9) |
 | 264–265, 272, 274 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
 
 ### contact.html
@@ -138,13 +140,13 @@ A parent or a nervous beginner decides whether to enquire on a few facts. These 
 |---|---|---|
 | 8 | | Domain |
 | 84 | `[DATE]` | Date the notice was last updated, in the hero card |
-| 94–99 | `[PRIVACY NOTICE TO COME: …]` | Check the whole template against ICO guidance, then delete this line |
-| 104 | `[EMAIL]` | Contact for privacy questions |
-| 133 | `[EMAIL PROVIDER]` | Email provider |
-| 134 | `[HOSTING PROVIDER]` | Hosting provider (probably GitHub Pages) |
-| 142 | `[UPDATE THIS IF ANALYTICS ARE ADDED]` | Only if analytics are added |
-| 149 | `[PERIOD]` twice | How long enquiries and booking records are kept |
-| 197–198, 205, 207 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+| 94–95 | (comment only; the visible warning was removed with the samples) | Check the whole template against ICO guidance |
+| 103 | `[EMAIL]` | Contact for privacy questions |
+| 132 | `[EMAIL PROVIDER]` | Email provider |
+| 133 | `[HOSTING PROVIDER]` | Hosting provider (probably GitHub Pages) |
+| 141 | (comment only) | Only if analytics are added |
+| 148 | `[PERIOD]` twice | How long enquiries and booking records are kept |
+| 196–197, 204, 206 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
 
 ### thank-you.html and 404.html
 

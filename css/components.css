@@ -585,7 +585,6 @@ main > .hero--page:only-child > .hero__card { flex: 1; }
   width: min(100%, 18rem);
   justify-self: center;
 }
-.formats__photo .mh-arch { aspect-ratio: 4 / 5; }
 
 /* ---- Deck: the first lesson's four cards (lessons) -------------------------
    Square cards, each on a green, in a row. From 58em, with motion allowed
@@ -883,7 +882,10 @@ main > .hero--page:only-child > .hero__card { flex: 1; }
   line-height: var(--mh-leading-snug);
 }
 .list-lines li:last-child { border-bottom: 1px solid var(--mh-hairline); }
-.things__photo .mh-arch { aspect-ratio: 3 / 2; }
+.things__photo {
+  width: min(100%, 18rem);
+  justify-self: center;
+}
 
 /* ---- Enquiry: the intro beside the form ------------------------------------ */
 .enquiry__intro {

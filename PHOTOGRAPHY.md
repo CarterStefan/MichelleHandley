@@ -19,15 +19,15 @@ Until they arrive, the empty frames stay as they are.
 | Home, top of the page | Filled with a stage photo of her singing, toned to the brand's greens and golds and shown without a frame, so she stands in the green hero card. It's shown up to 591 px wide. A replacement needs the same toning, a background of exactly #0F4A35 (velvet), and clear space around her on every side but the bottom, where her hands can touch the edge. | About 7:8, no frame | 600, 900, 1200, 1600 |
 | Home, the band of twelve under "Meet Michelle" | Twelve capsules in three sizes, in a band that runs off both edges of the screen: three large, three medium and six small. The three large ones are filled with stage photos. The medium ones need shots 1 (a portrait by a window), 5 (teaching an adult, from behind) and 3 (singing, mid-phrase). The small ones need shots 4 (showing a warm-up), 9 (details), 7 (the lesson room), 8 (the online set-up), 6 (with a young student, from behind, with consent) and 10 (performing, from the audience). The photos at the two ends lose a little of one side to the edge of the screen, more on a tablet, so keep her in the middle of those. | Tall, 5:9 (capsule) | Large: 480, 900. Medium: 400, 600. Small: 200, 400 |
 | Lessons, top of the page | Already filled with a stage photo (Evita), toned to the greens and golds like the home photo. Shot 5 should replace it. Any photo here gets the same toning. | Tall, 5:9 (capsule) | 480, 800 |
-| Lessons, "In person or online" | 8. The online set-up: laptop, headphones, lyric sheet | Upright, 4:5 (arch) | 480, 800, 1200 |
-| About, "A few things about me" | 9. Details: the music stand, pencilled breath marks, a mug of tea | Landscape, 3:2 (arch) | 640, 1024, 1600 |
+| Lessons, "In person or online" | 8. The online set-up: laptop, headphones, lyric sheet | Tall, 5:9 (capsule) | 480, 800 |
+| About, "A few things about me" | 9. Details: the music stand, pencilled breath marks, a mug of tea | Tall, 5:9 (capsule) | 480, 800 |
 | About, top of the page | Already filled with a stage photo (Fiddler on the Roof), cropped to the capsule and toned like the home photo. Swap in shot 1 if you prefer, toned the same way. | Tall, 5:9 (capsule) | 480, 800 |
 | About, the row of six under "My story" | Two are filled with stage photos. The other four need shots 3 (singing, mid-phrase), 4 (showing a warm-up), 5 (teaching an adult, from behind) and 10 (performing, from the audience). | Tall, 5:9 (capsule) | 400, 600 |
 | Thank-you page | Filled with a stage photo (Sister Act), toned like the home photo. Anything joyful works here. | Tall, 5:9 (capsule) | 480, 800 |
 
 Each empty slot on the site shows a small label with its shot number ("Shot 8") so it's clear what belongs there.
 
-Portraits of Michelle sit in the capsule, the tall pill shape of her logo's mark (5:9, so a 480 px wide export is 864 px tall). It rounds off the top and the bottom, so leave space above her head and below her shoulders, and keep her in the middle third of the frame: the sides are what a capsule crops first. Wider photos sit in the arch, which rounds off only the top, like a doorway.
+Portraits of Michelle sit in the capsule, the tall pill shape of her logo's mark (5:9, so a 480 px wide export is 864 px tall). It rounds off the top and the bottom, so leave space above her head and below her shoulders, and keep her in the middle third of the frame: the sides are what a capsule crops first. Since December 2026 every photo on the site is in a capsule, including the two detail shots (8 and 9), so shoot those upright too. The arch, which rounds off only the top like a doorway, is still part of the brand for wider photos but isn't used at present.
 
 ## How they should look
 
