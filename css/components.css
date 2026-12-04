@@ -824,14 +824,11 @@ main > .hero--page:only-child > .hero__card { flex: 1; }
   font-weight: var(--mh-weight-medium);
 }
 
+/* One field per line, each the form's full width, so an email address
+   never gets cut off */
 .form {
   display: flex;
   flex-direction: column;
-  gap: var(--mh-space-5);
-}
-.form__row {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
   gap: var(--mh-space-5);
 }
 /* Honeypot: hidden from people. Web3Forms discards anything that ticks it. */
@@ -1233,7 +1230,7 @@ main:has(> .hero:last-child) + .site-footer { border-top-color: transparent; }
      here would be of the section, not the card. */
   .hero--contact .hero__card {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 30rem);   /* the form no wider than it needs */
+    grid-template-columns: minmax(0, 1fr) minmax(0, 32rem);   /* the form no wider than it needs */
     grid-template-rows: auto 1fr;
     gap: 0 var(--mh-space-8);
     padding: var(--mh-pad) var(--mh-pad) calc(81 / 1440 * (100vw - 2 * var(--mh-gutter)) + var(--mh-space-6));
@@ -1246,6 +1243,9 @@ main:has(> .hero:last-child) + .site-footer { border-top-color: transparent; }
     margin: 0;
     padding: var(--mh-space-6);
   }
+  /* A little closer than the other forms, with the message box at its
+     minimum height, so the whole form fits on a 900px-tall screen */
+  .hero--contact .form { gap: var(--mh-space-4); }
   .hero--contact .hero__foot {
     grid-column: 1;
     grid-row: 2;

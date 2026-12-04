@@ -66,8 +66,8 @@ A parent or a nervous beginner decides whether to enquire on a few facts. These 
 | 312–313 | `[PHONE]`, `[EMAIL]` | Enquiry intro; make them `tel:` and `mailto:` links |
 | 317 | | Web3Forms access key (replace `YOUR_WEB3FORMS_ACCESS_KEY`) |
 | 321 | | Domain, in the form's redirect to the thank-you page |
-| 351 | `[EMAIL]` | In the "didn't send" message |
-| 386–387, 394, 396 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+| 349 | `[EMAIL]` | In the "didn't send" message |
+| 384–385, 392, 394 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
 
 ### lessons.html
 
@@ -88,8 +88,8 @@ A parent or a nervous beginner decides whether to enquire on a few facts. These 
 | 275 | `[RESPONSE TIME]` | Usual response time, in the enquiry intro |
 | 278–279 | `[PHONE]`, `[EMAIL]` | Enquiry intro |
 | 283, 287 | | Web3Forms access key; domain in the redirect |
-| 317 | `[EMAIL]` | In the "didn't send" message |
-| 352–353, 360, 362 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+| 315 | `[EMAIL]` | In the "didn't send" message |
+| 350–351, 358, 360 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
 
 ### prices.html
 
@@ -127,9 +127,9 @@ A parent or a nervous beginner decides whether to enquire on a few facts. These 
 | 8 | | Domain |
 | 81 | `[RESPONSE TIME]` | Usual response time |
 | 85, 89 | | Web3Forms access key; domain in the redirect |
-| 120 | `[EMAIL]` | In the "didn't send" message |
-| 129, 133, 137 | `[EMAIL]`, `[PHONE]`, `[@HANDLE]` | Contact details in the hero card, beside the form; make them links |
-| 179–180, 187, 189 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+| 118 | `[EMAIL]` | In the "didn't send" message |
+| 127, 131, 135 | `[EMAIL]`, `[PHONE]`, `[@HANDLE]` | Contact details in the hero card, beside the form; make them links |
+| 177–178, 185, 187 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
 
 ### privacy.html
 

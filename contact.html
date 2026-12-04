@@ -91,17 +91,15 @@
             <!-- Honeypot: hidden from people; Web3Forms discards submissions that tick it -->
             <input class="form__honeypot" type="checkbox" name="botcheck">
 
-            <div class="form__row">
-              <div class="field">
-                <label class="field__label" for="c-name">Your name</label>
-                <input class="field__input" id="c-name" name="name" type="text" autocomplete="name" required>
-                <p class="field__error" id="c-name-error" data-missing="Please add your name." hidden><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="currentColor"/><path d="M9 4.5V10M9 13V13.2" stroke-width="2.2" stroke-linecap="round"/></svg><span class="field__error-text"></span></p>
-              </div>
-              <div class="field">
-                <label class="field__label" for="c-email">Email</label>
-                <input class="field__input" id="c-email" name="email" type="email" autocomplete="email" required>
-                <p class="field__error" id="c-email-error" data-missing="Please add your email so I can reply." data-invalid="Please check your email address. It should look like name@example.com." hidden><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="currentColor"/><path d="M9 4.5V10M9 13V13.2" stroke-width="2.2" stroke-linecap="round"/></svg><span class="field__error-text"></span></p>
-              </div>
+            <div class="field">
+              <label class="field__label" for="c-name">Your name</label>
+              <input class="field__input" id="c-name" name="name" type="text" autocomplete="name" required>
+              <p class="field__error" id="c-name-error" data-missing="Please add your name." hidden><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="currentColor"/><path d="M9 4.5V10M9 13V13.2" stroke-width="2.2" stroke-linecap="round"/></svg><span class="field__error-text"></span></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="c-email">Email</label>
+              <input class="field__input" id="c-email" name="email" type="email" autocomplete="email" required>
+              <p class="field__error" id="c-email-error" data-missing="Please add your email so I can reply." data-invalid="Please check your email address. It should look like name@example.com." hidden><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="currentColor"/><path d="M9 4.5V10M9 13V13.2" stroke-width="2.2" stroke-linecap="round"/></svg><span class="field__error-text"></span></p>
             </div>
 
             <div class="field">
@@ -113,7 +111,7 @@
             <div class="field">
               <label class="field__label" for="c-message">Your message</label>
               <p class="field__hint" id="c-message-hint">About lessons? Say what you’d love to sing, any exam or audition coming up, and your child’s age if the lessons are for them.</p>
-              <textarea class="field__input" id="c-message" name="message" rows="5" aria-describedby="c-message-hint" required></textarea>
+              <textarea class="field__input" id="c-message" name="message" rows="3" aria-describedby="c-message-hint" required></textarea>
               <p class="field__error" id="c-message-error" data-missing="Please add a message." hidden><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="currentColor"/><path d="M9 4.5V10M9 13V13.2" stroke-width="2.2" stroke-linecap="round"/></svg><span class="field__error-text"></span></p>
             </div>
 
