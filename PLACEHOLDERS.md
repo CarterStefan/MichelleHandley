@@ -96,15 +96,15 @@ A parent or a nervous beginner decides whether to enquire on a few facts. These 
 | Line | Visible token | What's needed |
 |---|---|---|
 | 8 | | Domain |
-| 86 | `[PRICE]` | First lesson price, in the hero card (the same as line 112) |
+| 86 | `[PRICE]` | First lesson price, in the hero card (the same as line 113) |
 | 103 | `[ONE LINE ABOUT YOUR PRICES, …]` | A line about pricing |
-| 112 | `[PRICE]` for `[LESSON LENGTH]` | First lesson card |
-| 124 | `[PRICE]` for `[LESSON LENGTH]` | Single lessons card |
-| 128 | `[ANYTHING ELSE INCLUDED, …]` | Anything else a lesson includes, or delete the line |
-| 133–140 | `[BLOCK BOOKING, IF YOU OFFER ONE]`, `[HOW MANY LESSONS, AND ANY DISCOUNT]`, `[PRICE]` for `[NUMBER]` lessons, "Works out at `[PRICE]` a lesson", `[WHAT A BLOCK ADDS, …]` | A block booking, or delete the whole card |
-| 159 | `[HOW AND WHEN TO PAY]` | How and when students pay |
-| 163 | `[NUMBER]`, `[WHAT HAPPENS WITH LATER CANCELLATIONS]` | Cancellation notice and terms |
-| 205–206, 213, 215 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+| 113 | `[PRICE]` for `[LESSON LENGTH]` | First lesson card |
+| 127 | `[PRICE]` for `[LESSON LENGTH]` | Single lessons card |
+| 132 | `[ANYTHING ELSE INCLUDED, …]` | Anything else a lesson includes, or delete the line |
+| 137–146 | `[BLOCK BOOKING, IF YOU OFFER ONE]`, `[HOW MANY LESSONS, AND ANY DISCOUNT]`, `[PRICE]` for `[NUMBER]` lessons, "Works out at `[PRICE]` a lesson", `[WHAT A BLOCK ADDS, …]` | A block booking, or delete the whole card |
+| 165 | `[HOW AND WHEN TO PAY]` | How and when students pay |
+| 169 | `[NUMBER]`, `[WHAT HAPPENS WITH LATER CANCELLATIONS]` | Cancellation notice and terms |
+| 211–212, 219, 221 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
 
 ### about.html
 
