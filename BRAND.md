@@ -92,7 +92,7 @@ Gold on ivory is 1.5 : 1. Use it for shapes only, never text. Don't use any pair
 | Buttons | Jost 500 | 17px | 1 |
 | Labels | Jost 500, caps, +12% tracking | 14px | 1.2 |
 
-- On the website, each page's hero headline is Display and every section headline is Heading 1 (32 to 44px), so the hero is the one big moment and the rest of the page stays calm. In the home page's hero card, the headline and the place line under it are Display but never more than 5.6% of the card's width, so the composition keeps its shape on smaller screens. Card titles, details and questions are Heading 2. Footer links are Small. (Two bigger sizes, Poster and Feature, were tried in November 2026 and retired the same month: the type read as too loud.)
+- On the website, each page's hero headline and every section headline is Display, so the page keeps the hero's voice all the way down. In the home page's hero card, the headline and the place line under it are Display but never more than 5.6% of the card's width, so the composition keeps its shape on smaller screens. Card titles and details are Heading 1, and the text in cards is Heading 3's size in Jost. Questions and sentence-length details are Heading 2. Footer links are Small. (Two sizes above Display, Poster and Feature, were tried in November 2026 and retired the same month: the type read as too loud. In December 2026 the calmer scale that replaced them read as timid beside the hero cards, so the sections moved up a step, staying within the kit's sizes.)
 - Headlines are sentence case. Marcellus has one weight: never bold it (`font-synthesis: none`) and never set it in capitals.
 - Labels are short (three words at most) and used sparingly.
 - Keep body text to about 66 characters a line (`--mh-measure`).

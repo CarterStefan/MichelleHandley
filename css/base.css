@@ -36,7 +36,7 @@ img { height: auto; }
 
 /* Headlines: Marcellus, sentence case, never bold. They take their colour
    from the surface they sit on. */
-h1, h2, h3 {
+h1, h2, h3, h4 {
   margin: 0;
   font-family: var(--mh-font-display);
   font-weight: var(--mh-weight-regular);
@@ -121,8 +121,8 @@ button, input, select, textarea { font: inherit; }
 }
 
 /* Headline sizes. The hero's headline is Display (40 to 64px), sitting a
-   hair left so its stems line up with the text below. Every section headline
-   is one size down (32 to 44px), so the hero is the one big moment. */
+   hair left so its stems line up with the text below. Section headlines are
+   Display too (December 2026: one size down read as timid beside the hero). */
 .type-display {
   margin-left: -0.04em;
   font-size: var(--mh-text-3xl);
@@ -144,17 +144,19 @@ button, input, select, textarea { font: inherit; }
   flex-direction: column;
   align-items: center;
   gap: var(--mh-space-4);
-  max-width: 40rem;
+  max-width: 60rem;
   margin: 0 auto var(--mh-section-gap);
   text-align: center;
 }
+.sec__head > p:not(.mh-label) { font-size: var(--mh-text-lg); line-height: var(--mh-leading-lead); }
 .sec__head .mh-btn,
 .sec__head .text-link,
 .sec__head .btn-row { margin-top: var(--mh-space-2); }
 .sec__head .btn-row { justify-content: center; }
 .sec__title {
-  font-size: var(--mh-text-2xl);
-  line-height: var(--mh-leading-snug);
+  font-size: var(--mh-text-3xl);
+  line-height: var(--mh-leading-tight);
+  text-wrap: balance;
 }
 
 /* ==========================================================================

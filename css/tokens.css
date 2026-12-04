@@ -25,9 +25,9 @@
   --mh-text-sm: var(--mh-size-small);      /* 15px  captions, form hints */
   --mh-text-base: var(--mh-size-body);     /* 17–18px  body */
   --mh-text-lg: var(--mh-size-h3);         /* 20–24px  lead text */
-  --mh-text-xl: var(--mh-size-h2);         /* 24–30px  h3, card titles, details */
-  --mh-text-2xl: var(--mh-size-h1);        /* 32–44px  section headlines */
-  --mh-text-3xl: var(--mh-size-display);   /* 40–64px  hero headlines */
+  --mh-text-xl: var(--mh-size-h2);         /* 24–30px  h3, questions, small print headings */
+  --mh-text-2xl: var(--mh-size-h1);        /* 32–44px  card titles, details, quotes */
+  --mh-text-3xl: var(--mh-size-display);   /* 40–64px  hero and section headlines */
 
   --mh-leading-tight: var(--mh-lh-display);  /* hero headlines */
   --mh-leading-snug: var(--mh-lh-heading);   /* h2, h3, card titles */
@@ -45,7 +45,8 @@
   --mh-space-8: 4rem;          /* 64px */
   --mh-space-9: 6rem;          /* 96px */
   --mh-gutter: clamp(1.5rem, 1rem + 2.5vw, 4rem);   /* page side margin: 24px on phones, 64px on desktops */
-  --mh-container: 70rem;       /* 1120px content width: twelve columns with 24px between them */
+  --mh-container: 96rem;       /* 1536px content width: twelve columns with 24px between them. Up to
+                                  1664px screens it matches the hero card, the page less --mh-gutter */
   /* One section size everywhere, so every gap on a page matches */
   --mh-section: clamp(4.5rem, 2rem + 8vw, 8.5rem);         /* 72 to 136px */
   --mh-section-gap: clamp(2.5rem, 2rem + 2vw, 3.5rem);     /* a section's head to its content */
