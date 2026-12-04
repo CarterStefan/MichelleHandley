@@ -94,36 +94,55 @@
       </div>
     </section>
 
-    <!-- Prices: ivory, the list in an outlined panel -->
+    <!-- Prices: ivory, three cards. The first lesson is the velvet card with
+         the section's one solid button; the others are outlined. -->
     <section class="sec mh-on-light" id="prices" aria-labelledby="prices-title">
       <div class="container">
         <div class="sec__head" data-reveal>
           <h2 class="sec__title" id="prices-title">What a lesson costs</h2>
           <p><!-- PLACEHOLDER: one line about pricing, e.g. whether it's the same in person and online -->[ONE LINE ABOUT YOUR PRICES, E.G. THE SAME IN PERSON AND ONLINE]</p>
         </div>
-        <div class="panel panel--outline panel--narrow" data-reveal>
-          <ul class="price-list">
-            <li class="price">
-              <h3 class="price__name">First lesson</h3>
-              <p>A relaxed introduction to meet, sing a little and make a plan together.</p>
-              <p class="price__amount"><!-- PLACEHOLDER: first lesson price -->[PRICE] for <!-- PLACEHOLDER: first lesson length -->[LESSON LENGTH]</p>
-            </li>
-            <li class="price">
-              <h3 class="price__name">Single lessons</h3>
-              <p>Booked as you go. Ideal if your diary changes week to week.</p>
-              <p class="price__amount"><!-- PLACEHOLDER: single lesson price -->[PRICE] for <!-- PLACEHOLDER: single lesson length -->[LESSON LENGTH]</p>
-            </li>
-            <li class="price">
-              <!-- PLACEHOLDER: block booking, if Michelle offers one. Otherwise delete this row. -->
-              <h3 class="price__name">[BLOCK BOOKING, IF YOU OFFER ONE]</h3>
-              <p>[HOW MANY LESSONS, AND ANY DISCOUNT]</p>
-              <p class="price__amount"><!-- PLACEHOLDER: block booking price -->[PRICE]</p>
-            </li>
-          </ul>
-          <div class="panel__foot">
-            <a class="text-link" href="lessons.html#first-lesson">What happens in a first lesson</a>
-          </div>
-        </div>
+        <ul class="price-cards" data-reveal>
+          <li class="price-card mh-on-dark">
+            <div class="price-card__top">
+              <p class="mh-label">Start here</p>
+              <h3 class="price-card__name">First lesson</h3>
+            </div>
+            <p class="price-card__about">A relaxed introduction to meet, sing a little and make a plan together. Where everyone starts, whatever your experience.</p>
+            <p class="price-card__amount"><!-- PLACEHOLDER: first lesson price -->[PRICE] <span class="price-card__per">for <!-- PLACEHOLDER: first lesson length -->[LESSON LENGTH]</span></p>
+            <ul class="price-card__list">
+              <li>A chat about what you’d love to sing</li>
+              <li>A gentle warm-up</li>
+              <li>A song you love</li>
+              <li>A plan to take away</li>
+            </ul>
+            <a class="mh-btn mh-btn--gold price-card__action" href="./#contact">Book a first lesson</a>
+          </li>
+          <li class="price-card price-card--outline">
+            <h3 class="price-card__name">Single lessons</h3>
+            <p class="price-card__about">Booked as you go. Ideal if your diary changes week to week.</p>
+            <p class="price-card__amount"><!-- PLACEHOLDER: single lesson price -->[PRICE] <span class="price-card__per">for <!-- PLACEHOLDER: single lesson length -->[LESSON LENGTH]</span></p>
+            <ul class="price-card__list">
+              <li>In person in Stafford or online</li>
+              <li>Pop and musical theatre, exams and auditions</li>
+              <li><!-- PLACEHOLDER: anything else a lesson includes, or delete this line -->[ANYTHING ELSE INCLUDED, E.G. BACKING TRACKS AND NOTES]</li>
+            </ul>
+            <a class="mh-btn mh-btn--outline-on-light price-card__action" href="contact.html">Get in touch</a>
+          </li>
+          <li class="price-card price-card--outline">
+            <!-- PLACEHOLDER: block booking, if Michelle offers one. Otherwise delete this card. -->
+            <h3 class="price-card__name">[BLOCK BOOKING, IF YOU OFFER ONE]</h3>
+            <p class="price-card__about">[HOW MANY LESSONS, AND ANY DISCOUNT] Ideal if you’d like a steady rhythm.</p>
+            <p class="price-card__amount"><!-- PLACEHOLDER: block booking price -->[PRICE] <span class="price-card__per">for <!-- PLACEHOLDER: lessons in a block -->[NUMBER] lessons</span></p>
+            <p class="price-card__saving">Works out at <!-- PLACEHOLDER: block price divided by its lessons -->[PRICE] a lesson</p>
+            <ul class="price-card__list">
+              <li>Everything in a single lesson</li>
+              <li><!-- PLACEHOLDER: what a block adds, e.g. the same time each week, or delete this line -->[WHAT A BLOCK ADDS, E.G. THE SAME TIME EACH WEEK]</li>
+            </ul>
+            <a class="mh-btn mh-btn--outline-on-light price-card__action" href="contact.html">Get in touch</a>
+          </li>
+        </ul>
+        <p class="price-cards__foot" data-reveal><a class="text-link" href="lessons.html#first-lesson">What happens in a first lesson</a></p>
       </div>
     </section>
 

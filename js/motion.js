@@ -1,14 +1,16 @@
 /* ==========================================================================
    Michelle Handley · motion.js, loaded with defer
    --------------------------------------------------------------------------
-   Three small enhancements. The page is complete without any of them:
+   Four small enhancements. The page is complete without any of them:
    1. The header goes compact once the page has moved, and steps aside when
       the footer's logo comes into view (two logos never share a screen).
    2. Elements marked data-reveal fade and rise into view, staggered with
       whatever arrives alongside them.
    3. data-reveal="draw" (the stave) plays once when it enters view.
+   4. On lessons, the first lesson's cards rise one by one into their row
+      as you scroll through their section.
    The timings and the easing curve are custom properties in the stylesheet.
-   With reduced motion, 2 and 3 are skipped and everything is simply shown.
+   With reduced motion, 2 to 4 are skipped and everything is simply shown.
    ========================================================================== */
 
 const root = document.documentElement;
@@ -78,4 +80,62 @@ if (stillPlease.matches || !('IntersectionObserver' in window)) {
   stillPlease.addEventListener('change', () => {
     if (stillPlease.matches) targets.forEach(show);
   });
+}
+
+// 4. The first lesson's deck (lessons) --------------------------------------------
+// The CSS holds the section still and places each card from two values set
+// here: --p, how far through the section the visitor has scrolled (0 to 1),
+// and --travel, from the cards' row to the foot of the frame. --p follows the
+// scroll position with a little easing each frame, so a wheel's steps
+// become one glide. It only plays with .has-motion.
+const deck = document.querySelector('.deck');
+
+if (deck && root.classList.contains('has-motion')) {
+  const frame = deck.querySelector('.deck__frame');
+  const cards = deck.querySelector('.deck__cards');
+  let target = 0;
+  let shown = -1;
+  let running = false;
+
+  const measure = () => {
+    const box = deck.getBoundingClientRect();
+    const length = box.height - window.innerHeight;
+    target = length > 0 ? Math.min(Math.max(-box.top / length, 0), 1) : 1;
+  };
+
+  // The CSS takes the peek off this, so a waiting card's top still shows
+  // (offsetTop, so the row's own reveal, a transform, doesn't skew it)
+  const setTravel = () => {
+    let top = 0;
+    let el = cards;
+    while (el && el !== frame) {
+      top += el.offsetTop;
+      el = el.offsetParent;
+    }
+    if (el === frame) deck.style.setProperty('--travel', `${Math.ceil(frame.clientHeight - top)}px`);
+  };
+
+  const step = () => {
+    measure();
+    const gap = target - shown;
+    shown = Math.abs(gap) < 0.0005 || shown < 0 ? target : shown + gap * 0.16;
+    deck.style.setProperty('--p', shown.toFixed(4));
+    running = shown !== target;
+    if (running) requestAnimationFrame(step);
+  };
+
+  const start = () => {
+    if (!running) {
+      running = true;
+      requestAnimationFrame(step);
+    }
+  };
+
+  window.addEventListener('scroll', start, { passive: true });
+  window.addEventListener('resize', () => {
+    setTravel();
+    start();
+  });
+  setTravel();
+  step();
 }

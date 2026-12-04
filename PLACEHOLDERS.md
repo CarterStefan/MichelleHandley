@@ -81,29 +81,30 @@ A parent or a nervous beginner decides whether to enquire on a few facts. These 
 | 152 | `[WHAT YOU SEND AFTER EACH LESSON, …]` | Anything sent after online lessons, or delete |
 | 157–159 | Placeholder image and the label "Shot 8" | Photo of the online set-up (4:5 arch, shot 8) |
 | 169–172 | The bracketed quote, `[NAME]`, `[WHO THEY ARE, …]` | A real testimonial (a different one from the home page) |
-| 222 | `[AGE]` | Youngest age taught |
-| 240 | `[EXAM BOARDS]` | Exam boards |
-| 246 | `[YOUR SAFEGUARDING CHECK, …]` | Safeguarding answer. Only say yes once it's confirmed |
-| 258 | `[WHETHER THERE ARE STUDENT CONCERTS OR SHOWCASES, …]` | Whether there are concerts or showcases, and whether taking part is up to the student |
-| 275 | `[RESPONSE TIME]` | Usual response time, in the enquiry intro |
-| 278–279 | `[PHONE]`, `[EMAIL]` | Enquiry intro |
-| 283, 287 | | Web3Forms access key; domain in the redirect |
-| 315 | `[EMAIL]` | In the "didn't send" message |
-| 350–351, 358, 360 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+| 228 | `[AGE]` | Youngest age taught |
+| 246 | `[EXAM BOARDS]` | Exam boards |
+| 252 | `[YOUR SAFEGUARDING CHECK, …]` | Safeguarding answer. Only say yes once it's confirmed |
+| 264 | `[WHETHER THERE ARE STUDENT CONCERTS OR SHOWCASES, …]` | Whether there are concerts or showcases, and whether taking part is up to the student |
+| 281 | `[RESPONSE TIME]` | Usual response time, in the enquiry intro |
+| 284–285 | `[PHONE]`, `[EMAIL]` | Enquiry intro |
+| 289, 293 | | Web3Forms access key; domain in the redirect |
+| 321 | `[EMAIL]` | In the "didn't send" message |
+| 356–357, 364, 366 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
 
 ### prices.html
 
 | Line | Visible token | What's needed |
 |---|---|---|
 | 8 | | Domain |
-| 86 | `[PRICE]` | First lesson price, in the hero card (the same as line 109) |
-| 102 | `[ONE LINE ABOUT YOUR PRICES, …]` | A line about pricing |
-| 109 | `[PRICE]` for `[LESSON LENGTH]` | First lesson |
-| 114 | `[PRICE]` for `[LESSON LENGTH]` | Single lessons |
-| 117–120 | `[BLOCK BOOKING, IF YOU OFFER ONE]`, `[HOW MANY LESSONS, AND ANY DISCOUNT]`, `[PRICE]` | A block booking, or delete the row |
-| 140 | `[HOW AND WHEN TO PAY]` | How and when students pay |
-| 144 | `[NUMBER]`, `[WHAT HAPPENS WITH LATER CANCELLATIONS]` | Cancellation notice and terms |
-| 186–187, 194, 196 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
+| 86 | `[PRICE]` | First lesson price, in the hero card (the same as line 112) |
+| 103 | `[ONE LINE ABOUT YOUR PRICES, …]` | A line about pricing |
+| 112 | `[PRICE]` for `[LESSON LENGTH]` | First lesson card |
+| 124 | `[PRICE]` for `[LESSON LENGTH]` | Single lessons card |
+| 128 | `[ANYTHING ELSE INCLUDED, …]` | Anything else a lesson includes, or delete the line |
+| 133–140 | `[BLOCK BOOKING, IF YOU OFFER ONE]`, `[HOW MANY LESSONS, AND ANY DISCOUNT]`, `[PRICE]` for `[NUMBER]` lessons, "Works out at `[PRICE]` a lesson", `[WHAT A BLOCK ADDS, …]` | A block booking, or delete the whole card |
+| 159 | `[HOW AND WHEN TO PAY]` | How and when students pay |
+| 163 | `[NUMBER]`, `[WHAT HAPPENS WITH LATER CANCELLATIONS]` | Cancellation notice and terms |
+| 205–206, 213, 215 | `[PHONE]`, `[EMAIL]` | Footer, Instagram and Facebook URLs |
 
 ### about.html
 

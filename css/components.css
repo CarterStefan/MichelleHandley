@@ -587,30 +587,108 @@ main > .hero--page:only-child > .hero__card { flex: 1; }
 }
 .formats__photo .mh-arch { aspect-ratio: 4 / 5; }
 
-/* ---- Prices: what it is on the left, what it costs on the right ------------ */
-.price-list {
-  width: 100%;
+/* ---- Deck: the first lesson's four cards (lessons) -------------------------
+   Square cards, each on a green, in a row. From 58em, with motion allowed
+   and room to hold the section still, the section stays put while you
+   scroll, and the cards rise from the foot of the screen one by one into
+   their places in the row (see the motion rules at the end of this file). */
+.deck__cards {
+  display: grid;
+  gap: var(--mh-space-4);
   margin: 0;
   padding: 0;
   list-style: none;
+  counter-reset: step;
 }
-.price {
+.deck__card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mh-space-3);
+  min-height: 16rem;
+  padding: var(--mh-space-5);
+  counter-increment: step;
+}
+/* The step's number, large, at the top; decorative, so screen readers skip it */
+.deck__card::before {
+  content: counter(step, decimal-leading-zero);
+  content: counter(step, decimal-leading-zero) / "";
+  margin-bottom: auto;
+  padding-bottom: var(--mh-space-6);
+  font-family: var(--mh-font-display);
+  font-size: var(--mh-text-2xl);
+  line-height: 1;
+  color: var(--mh-color-label);
+}
+.deck__card h3 { font-size: var(--mh-text-xl); }
+.deck__card p { color: var(--mh-color-text-muted); }
+
+/* ---- Price cards (prices): one under another, three across from 58em -------
+   The first lesson is a velvet card with the section's one solid button;
+   the others are outlined. Each card's button sits at its foot. */
+.price-cards {
   display: grid;
-  gap: var(--mh-space-2) var(--mh-space-5);
-  padding-block: var(--mh-space-5);
-  border-top: 1px solid var(--mh-hairline);
+  gap: var(--mh-space-5);
+  max-width: 30rem;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
 }
-.price:last-child { border-bottom: 1px solid var(--mh-hairline); }
-.price__name { font-size: var(--mh-text-xl); }
-.price__amount {
+.price-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--mh-space-4);
+  padding: var(--mh-pad);
+}
+.price-card--outline { border: 1px solid currentColor; }
+.price-card__top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--mh-space-2) var(--mh-space-4);
+  width: 100%;
+}
+/* The label comes first for screen readers, and sits on the right */
+.price-card__top .mh-label {
+  order: 1;
+  color: var(--mh-color-label);
+}
+.price-card__name { font-size: var(--mh-text-xl); }
+.price-card__about { color: var(--mh-color-text-muted); }
+.price-card__amount {
   margin-top: var(--mh-space-2);
   font-family: var(--mh-font-display);
-  font-size: var(--mh-text-xl);
+  font-size: var(--mh-text-2xl);
   line-height: var(--mh-leading-snug);
 }
-.price-list__note {
+.price-card__per {
+  display: block;
+  font-family: var(--mh-font-body);
+  font-size: var(--mh-text-base);
+  color: var(--mh-color-text-muted);
+}
+.price-card__saving {
+  margin-top: calc(-1 * var(--mh-space-2));
   font-size: var(--mh-text-sm);
   color: var(--mh-color-text-muted);
+}
+.price-card__list {
+  width: 100%;
+  margin: 0 0 var(--mh-space-4);
+  padding: 0;
+  list-style: none;
+}
+.price-card__list li {
+  padding-block: var(--mh-space-3);
+  border-top: 1px solid var(--mh-hairline);
+}
+.price-card__list li:last-child { border-bottom: 1px solid var(--mh-hairline); }
+.price-card__action { margin-top: auto; }
+.price-cards__foot {
+  max-width: none;
+  margin-top: var(--mh-section-gap);
+  text-align: center;
 }
 
 /* ---- Facts: a label and a value on each row (about) ------------------------ */
@@ -1054,29 +1132,21 @@ main:has(> .hero:last-child) + .site-footer { border-top-color: transparent; }
   .details { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--mh-space-6); }
   .details--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
-  /* Three steps run across; four wait for 58em */
-  .timeline:not(.timeline--four) { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--mh-space-6); }
-  .timeline:not(.timeline--four)::before {
+  /* The three steps run across */
+  .timeline { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--mh-space-6); }
+  .timeline::before {
     inset: calc(var(--mh-space-7) / 2) 0 auto;
     width: auto;
     height: 1px;
   }
-  .timeline:not(.timeline--four) > li {
+  .timeline > li {
     grid-template-columns: minmax(0, 1fr);
     align-items: start;
   }
-  .timeline:not(.timeline--four) > li::before { grid-row: auto; }
-  .timeline:not(.timeline--four) > li > * { grid-column: 1; }
+  .timeline > li::before { grid-row: auto; }
+  .timeline > li > * { grid-column: 1; }
 
-  .price { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
-  .price__name,
-  .price > p:not(.price__amount) { grid-column: 1; }
-  .price__amount {
-    grid-column: 2;
-    grid-row: 1 / span 2;
-    margin-top: 0;
-    text-align: right;
-  }
+  .deck__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
   .fact { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
   .fact dt { padding-top: var(--mh-space-2); }
@@ -1259,19 +1329,63 @@ main:has(> .hero:last-child) + .site-footer { border-top-color: transparent; }
 
   .details--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 
-  .timeline--four { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: var(--mh-space-6); }
-  .timeline--four::before {
-    inset: calc(var(--mh-space-7) / 2) 0 auto;
-    width: auto;
-    height: 1px;
+  .deck__cards {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--mh-space-5);
   }
-  .timeline--four > li {
-    grid-template-columns: minmax(0, 1fr);
-    align-items: start;
+  .deck__card { min-height: 22rem; }
+
+  .price-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: none;
   }
-  .timeline--four > li::before { grid-row: auto; }
-  .timeline--four > li > * { grid-column: 1; }
+  .price-card { padding: var(--mh-space-6); }
 
   .site-footer__top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .site-footer__inner { grid-template-columns: 1fr 1.25fr 0.75fr; }
+}
+
+/* ==========================================================================
+   The first lesson's deck, played by scrolling
+   --------------------------------------------------------------------------
+   Only from 58em, with scripting and motion allowed, and on a screen tall
+   enough to hold the section with room for the waiting cards beneath it.
+   The section grows by --mh-deck-scroll and its frame sticks, so the page
+   seems to stop while you scroll through it. js/motion.js sets two values
+   on the section:
+   - --p, the progress: 0 as the frame sticks, 1 as it lets go. The script
+     eases it towards the scroll position every frame, so wheel steps glide.
+   - --travel, the distance from the cards' row to the foot of the frame.
+   A waiting card sits in its own column with only its top (--mh-deck-peek)
+   showing at the foot of the frame, which says there's more to come. Each
+   rises over three tenths of the scroll from --s (the first is already in
+   place; the others start at 0.04, 0.3 and 0.56), on a smooth start and a
+   soft landing, and the full row holds for the last seventh. The frame
+   keeps the peek's height clear below the row, so a waiting card never
+   covers a card in place. Only transform moves. Without any of this the
+   row is simply there, which is also where the cards end. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-width: 58em) and (min-height: 48em) {
+  .has-motion .deck {
+    height: calc(100svh + var(--mh-deck-scroll));
+    padding-block: 0;
+  }
+  .has-motion .deck__frame {
+    position: sticky;
+    top: 0;
+    display: grid;
+    align-content: center;
+    height: 100svh;
+    padding-top: calc(var(--mh-header) - var(--mh-header-tuck));
+    padding-bottom: calc(var(--mh-deck-peek) + var(--mh-space-5));
+    overflow: clip;
+  }
+  .has-motion .deck__card {
+    --rise: clamp(0, (var(--p, 1) - var(--s)) * 10 / 3, 1);
+    transform: translateY(calc((1 - var(--rise) * var(--rise) * (3 - 2 * var(--rise))) * (var(--travel, 100svh) - var(--mh-deck-peek))));
+    will-change: transform;
+  }
+  .has-motion .deck__card:nth-child(1) { --s: -1; }
+  .has-motion .deck__card:nth-child(2) { --s: 0.04; }
+  .has-motion .deck__card:nth-child(3) { --s: 0.3; }
+  .has-motion .deck__card:nth-child(4) { --s: 0.56; }
 }

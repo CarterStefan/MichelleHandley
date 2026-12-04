@@ -70,6 +70,8 @@
   --mh-stagger: calc(var(--mh-beat) / 8);    /* 94ms between neighbours */
   --mh-ease: cubic-bezier(0.33, 0, 0.2, 1);  /* soft start, long settle, no bounce */
   --mh-rise: var(--mh-space-5);              /* how far things rise into place */
+  --mh-deck-scroll: 180svh;                  /* how far you scroll while the first lesson's cards play */
+  --mh-deck-peek: var(--mh-space-8);         /* how much of a waiting card shows at the foot of the screen */
 }
 @media (min-width: 48em) {
   :root {

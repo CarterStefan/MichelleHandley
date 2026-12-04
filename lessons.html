@@ -174,31 +174,37 @@
       </div>
     </section>
 
-    <!-- First lesson: four numbered steps, with one line through the numbers -->
-    <section class="sec mh-on-light" id="first-lesson" aria-labelledby="first-lesson-title">
-      <div class="container">
-        <div class="sec__head" data-reveal>
-          <h2 class="sec__title" id="first-lesson-title">What to expect from your first lesson</h2>
-          <p>No auditions and no judgement. Here’s how a first lesson usually goes.</p>
+    <!-- First lesson: four cards. From 58em, with motion allowed, the section
+         holds still while the cards rise one by one into their places in
+         the row; until then the waiting cards show their tops at the foot of
+         the screen (js/motion.js sets the progress). Otherwise they're simply
+         a row. -->
+    <section class="sec mh-on-light deck" id="first-lesson" aria-labelledby="first-lesson-title">
+      <div class="deck__frame">
+        <div class="container">
+          <div class="sec__head" data-reveal>
+            <h2 class="sec__title" id="first-lesson-title">What to expect from your first lesson</h2>
+            <p>No auditions and no judgement. Here’s how a first lesson usually goes.</p>
+          </div>
+          <ol class="deck__cards" data-reveal>
+            <li class="deck__card mh-on-dark">
+              <h3>A chat</h3>
+              <p>We’ll talk about what you love to sing, what you’d like to achieve and any experience you already have.</p>
+            </li>
+            <li class="deck__card mh-on-stage">
+              <h3>A gentle warm-up</h3>
+              <p>Simple breathing and vocal exercises, so I can hear your voice and you can feel how it works.</p>
+            </li>
+            <li class="deck__card mh-on-dark">
+              <h3>A song you love</h3>
+              <p>We’ll sing something you’ve chosen, and I’ll show you one or two small changes you can try straight away.</p>
+            </li>
+            <li class="deck__card mh-on-stage">
+              <h3>A plan</h3>
+              <p>You’ll leave with a few exercises to practise and a clear idea of where lessons could take you.</p>
+            </li>
+          </ol>
         </div>
-        <ol class="timeline timeline--four" data-reveal>
-          <li>
-            <h3>A chat</h3>
-            <p>We’ll talk about what you love to sing, what you’d like to achieve and any experience you already have.</p>
-          </li>
-          <li>
-            <h3>A gentle warm-up</h3>
-            <p>Simple breathing and vocal exercises, so I can hear your voice and you can feel how it works.</p>
-          </li>
-          <li>
-            <h3>A song you love</h3>
-            <p>We’ll sing something you’ve chosen, and I’ll show you one or two small changes you can try straight away.</p>
-          </li>
-          <li>
-            <h3>A plan</h3>
-            <p>You’ll leave with a few exercises to practise and a clear idea of where lessons could take you.</p>
-          </li>
-        </ol>
       </div>
     </section>
 
