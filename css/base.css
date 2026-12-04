@@ -13,6 +13,8 @@ html {
   text-size-adjust: 100%;
   /* Anchors land below the sticky header */
   scroll-padding-top: calc(var(--mh-header) - var(--mh-header-tuck) + var(--mh-space-5));
+  /* Room below a focused element, so its focus ring never sits on the screen's edge */
+  scroll-padding-bottom: var(--mh-space-5);
 }
 
 body {

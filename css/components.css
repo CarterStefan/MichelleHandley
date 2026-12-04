@@ -174,7 +174,7 @@
 .hero__lead {
   max-width: 30rem;
   font-size: var(--mh-text-lg);
-  line-height: var(--mh-leading-snug);
+  line-height: var(--mh-leading-lead);
   color: var(--mh-color-text-muted);
 }
 .hero__text > p + p { margin-top: var(--mh-space-4); }
@@ -350,8 +350,6 @@ main > .hero:only-child > .hero__grid {
   display: block;
   margin-bottom: var(--mh-space-1);
   font-size: var(--mh-text-xs);
-  letter-spacing: var(--mh-tracking-label);
-  text-transform: uppercase;
 }
 .mh-on-light .photo-note { color: var(--mh-moss); }
 
@@ -821,24 +819,31 @@ textarea.field__input {
   color: var(--mh-error);
 }
 .field__error[hidden] { display: none; }
-.field__error svg { flex: none; }
-.field__error svg path { stroke: var(--mh-ivory); }
+.field__error svg,
+.form__status svg { flex: none; }
+.field__error svg path,
+.form__status svg path { stroke: var(--mh-ivory); }
 
 
 /* Shown by js/site.js if the enquiry couldn't be sent */
 .form__status {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--mh-space-3);
   padding: var(--mh-space-4);
   border: var(--mh-outline) solid var(--mh-error);
   font-weight: var(--mh-weight-medium);
   color: var(--mh-error);
 }
+.form__status[hidden] { display: none; }
+.form__status svg { margin-top: var(--mh-space-1); }
 .form__small { font-size: var(--mh-text-xs); color: var(--mh-color-text-muted); }
 
 /* ---- Notes: the privacy notice, one centred column of headed notes -------- */
 .notes {
   display: flex;
   flex-direction: column;
-  max-width: 48rem;
+  max-width: 40rem;  /* about 70 characters a line */
   margin-inline: auto;
 }
 .notes__lead { margin-bottom: var(--mh-space-6); }

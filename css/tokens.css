@@ -32,6 +32,7 @@
   --mh-leading-tight: var(--mh-lh-display);  /* hero headlines */
   --mh-leading-snug: var(--mh-lh-heading);   /* h2, h3, card titles */
   --mh-leading-body: var(--mh-lh-body);      /* paragraphs */
+  --mh-leading-lead: 1.4;                    /* hero leads: large text that wraps to several lines */
 
   /* ---- Space (4px base) ---------------------------------------------- */
   --mh-space-1: 0.25rem;       /*  4px */

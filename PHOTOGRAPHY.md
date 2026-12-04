@@ -2,6 +2,16 @@
 
 This is for Michelle and anyone taking photos for her. The full photo guidance is in section 7 of the brand summary (`docs/brand/brand/MH-brand-summary.md`), with the 12-shot list for a first shoot of about an hour. This page lists which of those shots the website needs, and where they go. A fuller brief for each slot (minimum pixel sizes, light, mood, and two optional video loops) is in `brand/photo-shot-list.md`, which is kept on this machine and not published.
 
+## Shoot these first
+
+Every finished photo on the site today is a stage role. They show a performer, but a nervous beginner or a parent also needs to see a teacher. So three shots come first, ideally before launch:
+
+- **1. A portrait by a window**, warm and approachable. It could also replace the stage photo at the top of the about page.
+- **5. Teaching an adult, from behind them.** This one should replace the stage photo at the top of the lessons page, so the lessons page opens on a lesson.
+- **6. With a young student, from behind**, with a parent's written consent. This is the photo a parent looks for.
+
+Until they arrive, the empty frames stay as they are.
+
 ## What the website needs
 
 | Where | Shot (from the brand list) | Shape | Export widths |
