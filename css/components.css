@@ -623,7 +623,9 @@ main > .hero--page:only-child > .hero__card { flex: 1; }
 
 /* ---- Price cards (prices): one under another, three across from 58em -------
    The first lesson is a velvet card with the section's one solid button;
-   the others are outlined. Each card's button sits at its foot. */
+   the others are outlined. Each card's button sits at its foot. From 58em
+   the cards share five rows (subgrid), so their names, blurbs, prices,
+   lists and buttons line up across the row. */
 .price-cards {
   display: grid;
   gap: var(--mh-space-5);
@@ -655,8 +657,13 @@ main > .hero--page:only-child > .hero__card { flex: 1; }
 }
 .price-card__name { font-size: var(--mh-text-xl); }
 .price-card__about { color: var(--mh-color-text-muted); }
-.price-card__amount {
+.price-card__price {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mh-space-1);
   margin-top: var(--mh-space-2);
+}
+.price-card__amount {
   font-family: var(--mh-font-display);
   font-size: var(--mh-text-2xl);
   line-height: var(--mh-leading-snug);
@@ -668,7 +675,6 @@ main > .hero--page:only-child > .hero__card { flex: 1; }
   color: var(--mh-color-text-muted);
 }
 .price-card__saving {
-  margin-top: calc(-1 * var(--mh-space-2));
   font-size: var(--mh-text-sm);
   color: var(--mh-color-text-muted);
 }
@@ -1341,7 +1347,15 @@ main:has(> .hero:last-child) + .site-footer { border-top-color: transparent; }
     grid-template-columns: repeat(3, minmax(0, 1fr));
     max-width: none;
   }
-  .price-card { padding: var(--mh-space-6); }
+  .price-cards { row-gap: var(--mh-space-4); }
+  .price-card {
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    justify-items: start;
+    padding: var(--mh-space-6);
+  }
+  .price-card__action { align-self: end; }
 
   .site-footer__top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .site-footer__inner { grid-template-columns: 1fr 1.25fr 0.75fr; }
